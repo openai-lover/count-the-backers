@@ -1,0 +1,59 @@
+{
+  "app": "https://count-the-backers-kyuminkim.vercel.app/",
+  "repository": "https://github.com/openai-lover/count-the-backers",
+  "clientSourceCommit": "e097ffa8d86cbbaf7b33be0e5511b076b9bd3af0",
+  "chainWrite": false,
+  "client": "Read-only replay. Static Vite build.",
+  "build": "npm ci && npm run build",
+  "output": "dist",
+  "recordedAt": "2026-12-25T10:37:54.930Z",
+  "sha256Index": "cc2441d4d8620510c7f201c0d53694236358db6569059a3030f4cdec030afb51",
+  "sha256LocalAssets": "e53c9848897f012c2adb895ea14f410901b488e4d0f3bde623b9c064d463810d",
+  "hashScope": "Clean local checkout. Digest of JSON sorted relative path and SHA-256 pairs. Excludes separately published media. No remote identity inference.",
+  "localAssets": [
+    [
+      "archivo-license.txt",
+      "c3c8402eec0e31dc9a76851235b1c02a0bb821488b2db8e35bcc2ab60ca8fc2b"
+    ],
+    [
+      "archivo-narrow-license.txt",
+      "d75534d749c6421b070453af6a3fcbfbcb4bb2b9186392dfbe5a567535e806d5"
+    ],
+    [
+      "assets/archivo-latin-400-normal-Bl602Mgc.woff",
+      "9c0a51442fdc30e015f734d04fd957ae00e3f39cc07817050735da301c0d7eda"
+    ],
+    [
+      "assets/archivo-latin-400-normal-C81ewxNO.woff2",
+      "07f9160163da2ec0f6376ef9d27a2bb8163f98019ba798da4baafb154e30056e"
+    ],
+    [
+      "assets/archivo-latin-600-normal-3BBy0ZsW.woff2",
+      "d9e8c29fdd348edde2a4f9aae438e569dd165bbbdebda78495824a2d9aaa67e8"
+    ],
+    [
+      "assets/archivo-latin-600-normal-DwYieO8P.woff",
+      "d8536b902812ad5fd85a6da4a11d88057415ed98f6b27b600a3f6497d6340df6"
+    ],
+    [
+      "assets/archivo-narrow-latin-700-normal-DtADLsoy.woff2",
+      "062eae97e718b8a39ff5861d08046755eaf4c6f27f9a0fe861116d9d1305d6bf"
+    ],
+    [
+      "assets/archivo-narrow-latin-700-normal-DxmyBkwC.woff",
+      "41d185818de0c98750d65149b4468c34f77ba99692812c31bae7109b08669413"
+    ],
+    [
+      "assets/index-9PExEFUa.css",
+      "799dd7401aac79246188c0fa742a12e79c573acb63f56212e674ccd50a29f0e1"
+    ],
+    [
+      "assets/index-DWTYvs3o.js",
+      "2fe9cfc781e48cce2178dd2482dd43707addd226e9d422c4a142386dd26e124e"
+    ],
+    [
+      "index.html",
+      "cc2441d4d8620510c7f201c0d53694236358db6569059a3030f4cdec030afb51"
+    ]
+  ]
+}

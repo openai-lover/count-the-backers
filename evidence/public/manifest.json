@@ -1,0 +1,116 @@
+{
+  "caseId": "bsc97-local-150518514-ctb-v1-ABC",
+  "snapshotUtc": "2026-12-25T10:23:17.131Z",
+  "assembledAt": "2026-12-25T10:44:53.235483+00:00",
+  "sourceCommit": "70b3886d11192f640417535367721048e8f2b505",
+  "clientSourceCommit": "e097ffa8d86cbbaf7b33be0e5511b076b9bd3af0",
+  "environment": "macOS arm64, local Foundry fork of BSC testnet state",
+  "chainId": 97,
+  "block": "150518514",
+  "blockHash": "0xc02fd77382a235ad0f1c9ac8dc3d84ba78f3d556297b6f4a236b0be82e3ecfc1",
+  "publicTransactions": [],
+  "versions": {
+    "@foundry-rs/forge": "1.7.1",
+    "viem": "2.58.15",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "@semaphore-protocol/identity": "4.14.5",
+    "@semaphore-protocol/group": "4.14.5",
+    "@semaphore-protocol/proof": "4.14.5",
+    "@semaphore-protocol/contracts": "4.14.5",
+    "node": "25.9.0",
+    "solc": "0.8.26",
+    "npm": "11.12.1"
+  },
+  "measurements": {
+    "publicRpc": "launchQuoteConfig",
+    "publicRpcUtc": "2026-12-25T10:42:50.410Z",
+    "firstReadMs": {
+      "ms": 47.4,
+      "ok": true
+    },
+    "warmReadMs": {
+      "attempts": 30,
+      "failed": 0,
+      "p50Ms": 49.4,
+      "p95Ms": 66.2
+    },
+    "browser": "Google Chrome 159.0.8154.113",
+    "clickAttempted": 30,
+    "clickSuccess": 30,
+    "clickMedianMs": 31.2,
+    "clickP95Ms": 31.9,
+    "localBrowserReport": "../browser/report.json"
+  },
+  "reproduce": [
+    "npm ci",
+    "npm run typecheck",
+    "npm run lint",
+    "npm test",
+    "npm run verify:case",
+    "npm run verify:fork",
+    "npm run build"
+  ],
+  "limitations": [
+    "Synthetic roles and balances",
+    "Local execution uses simulated senders and time",
+    "No public deployment of the project contracts or signed transaction receipts",
+    "No human study or physical phone measurement",
+    "Historical read latencies can include caching",
+    "Block timestamp boundary risk remains. Forge warns about timestamp comparisons.",
+    "Member enrollment policy and identity uniqueness lack real issuer validation",
+    "No remote event receipt or live whitelist verification"
+  ],
+  "synthetic": "20 sorted public commitments and 48 Semaphore proofs. Three separate launchers receive synthetic deposits.",
+  "operation": "club/ABC, ctb/1. Local fork of Portal v1.3.0. FlapNewLauncherCreated, FlapDirectLaunched, pool Mint, issuance to dead address and FlapDistributionInitialized checked.",
+  "sdk": {
+    "proverVersion": "4.14.5",
+    "artifactVersion": "4.13.0",
+    "depth": 5,
+    "hashes": {
+      "wasm": "74ee373fc66bf81ca89de52602b555f16ef0e54c0e36e5b69c6e109d146acfb5",
+      "zkey": "a1431c24dc49e98d07d48e7bdacc002875bcb02a799d9156c6aa6bcbe0838926"
+    },
+    "generatedAt": "2026-12-25T10:23:56.332Z",
+    "generationMs": {
+      "n": 47,
+      "medianMs": 160.8,
+      "p95Ms": 209.2
+    }
+  },
+  "portal": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "localFactory": "0x8d227978cac2CC688bA9DA85Aa367F4Cff60a405",
+  "localLaunchers": [
+    "0x39fd20C5E548d6B0283D981d483E3f60Ef4B40d2",
+    "0xCd2449241CbBf308Ab85eC81595D1BeEd5fC51DB",
+    "0x969Cbc40b93309a1713a7B2d108c01d4E31542dD"
+  ],
+  "distinctCredentials": [
+    15,
+    14,
+    15
+  ],
+  "localResults": [
+    "A created and 20/20 quota claims",
+    "B below quorum and 20/20 principal claims",
+    "C failed its creation floor twice and 20/20 principal claims after expiry"
+  ],
+  "localTests": {
+    "typescript": 4,
+    "fork": 1,
+    "failures": 0,
+    "model": 144024,
+    "proofs": 48
+  },
+  "sha256": {
+    "fixtures/proofs.json": "94ea9e44c1da8f72bbcebe75b36d32aa7037d5240e286b57b51fc42e5cfef0c5",
+    "fixtures/vectors.json": "d604d2d55d11255ecb74073126a095cedfa14fa1259fd877525ffafd92e80344",
+    "evidence/public/chain.json": "64d176d2ac9324b57a122116ce0a901c728017f4fa0fc96b9744e79ca31d4721",
+    "evidence/public/contrast.json": "f5eb3bf432a6985d55bb3d2f20c8635923658e3b212a05fe6ecf9e1a650f0ba1",
+    "evidence/public/events.txt": "da8b22f72755a9276840a657a5cad6514d990fb6144b7cd44dc931e1560f36b4",
+    "evidence/public/fork.txt": "6010c5e1dde03ab3af8d541e524848dff07ce1834058b56508c11d6919221f93",
+    "evidence/public/prover.json": "6374afbfb0f58be66c004349879817e6a9af49ade98590f4c190ce3cf051f0c8",
+    "evidence/public/recheck.txt": "ab0fedb9c4d5151c8a13ca219dac23435c18462738ee2da299d678e6d0cb1849",
+    "evidence/public/rpc.json": "5080c40a60704bc8c144aed99dc727e52fa74927ed86d8fa9aaf57d59e5ea478"
+  }
+}

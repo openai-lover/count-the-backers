@@ -1,0 +1,104 @@
+{
+  "sourceCommit": "873d04a28c0d6f9af6809d7858f26d28f2544cd3",
+  "repository": "https://github.com/openai-lover/count-the-backers",
+  "website": "https://count-the-backers-kyuminkim.vercel.app/",
+  "readyUTC": "2026-12-25T10:46:29.740000+00:00",
+  "deploymentId": "dpl_HPMdMVRT6N8Fr38uAKHZWcxQVZS4",
+  "environment": "Vercel static production demo",
+  "build": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "cp media/pitch.mp4 media/captions.en.srt media/thumbnail.png dist/"
+  ],
+  "chainWrites": 0,
+  "review": "Manual recreation of the deployment requires the pinned source, not a moving branch.",
+  "publicChecks": {
+    "slug": "count-the-backers",
+    "url": "https://count-the-backers-kyuminkim.vercel.app/",
+    "browser": "159.0.8154.113",
+    "app": [
+      {
+        "checkedAt": "2026-12-25T10:46:53.777Z",
+        "viewport": [
+          1440,
+          900
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": null,
+        "title": "Count the Backers · Club editions",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Count the Backers Creators’ club / Edition 01 Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A Awaiting final proof 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 50% pool supply 20 funded wallets Round B Awaiting final proof 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 50% pool supply 20 funded wallets Final endorsement Can a second wallet count twice? Ready Synthetic club roster. No wallet needed. Replay the final endorsement Next step Restart Test a missing quote Semaphore verifies membership. The laun",
+        "overflowAt": [],
+        "middle": "Count the Backers Creators’ club / Edition 01 Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A New credential 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 15 / 15 Pool created · New Pool 0x52048…bf00b Round B Already counted 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 Full refunds claimed 20 of 20 returned Pinned fork · Flap A sent LP tokens to 0x…dead. B never called launch. Flap Portal BSC 97 · Local fork with synthetic balances. Pause Next step Restart Test a missing quote Semaphore verifies membership. The",
+        "final": "Count the Backers Creators’ club / Edition 01 Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A New credential 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 15 / 15 Pool created · New Pool 0x52048…bf00b Round B Already counted 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 Full refunds claimed 20 of 20 returned Round C · 15 approvals A · 50% needs 1,500 / C · 25% needs 3,000 C refunded Pinned fork A sent LP tokens to 0x…dead. B and C returned principal. No public launch. Replay Next step Restart Test a missing quot",
+        "changed": true,
+        "evidence": "Close Pinned fork evidence Local execution against BSC testnet state at block 150518514. Synthetic balances and members. No public launch or transactions. Semaphore · 48 verified proofs Group of 20 credentials. The second wallet in B submitted a fresh valid proof with an already used nullifier. Wallets and deposit times stay public. Issuers can collude. Warm proofs · 47 samples 160.8 ms median / 209.2 ms p95 Flap Pool Launch · v1.3.0 Read on 2026-12-25T10:23:17.131Z. Portal quote of $600 per test BNB. Each fork round used 20 × 0.166666666666666666 test BNB. The illustration rounds this to 2,000 units. Portal 0x000042108465206185A077Edc3F3fd2b49060000 A · Pool on fork 0x52048834d3387F28F2b9217Fc4d04996FA7bf00b A · Token 0x6352fd0BDd3095B92AfF6Fc570DA48ff56877777 LP at 0x…dead 1290994448735805624811 base units Pool allocation 500,000, reserve 500,000. All 20 A claims and all 40 B and C refunds were checked locally. No public transaction IDs. Reproduction and raw logs",
+        "evidenceOpened": true,
+        "fault": "Count the Backers Creators’ club / Edition 01 Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A New credential 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 15 / 15 Pool created · New Pool 0x52048…bf00b Round B Already counted 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 Full refunds claimed 20 of 20 returned Fault injection No price. Hold the launch. Refund after expiry. Hold Local test The original fork record stays intact. Replay Next step Restart Test a missing quote Semaphore verifies membership. The launche",
+        "faultChanged": true,
+        "restart": true
+      },
+      {
+        "checkedAt": "2026-12-25T10:46:55.964Z",
+        "viewport": [
+          390,
+          844
+        ],
+        "status": "verified",
+        "networkErrors": [],
+        "pageErrors": [],
+        "externalHosts": [],
+        "captureMode": "Browser timer replay. No protocol latency measured.",
+        "http": 200,
+        "csp": null,
+        "title": "Count the Backers · Club editions",
+        "redirected": false,
+        "hardReload": true,
+        "initial": "Count the Backers Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A Awaiting final proof 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 50% pool supply 20 funded wallets Round B Awaiting final proof 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 50% pool supply 20 funded wallets Final endorsement Can a second wallet count twice? Ready Synthetic club roster. No wallet needed. Replay the final endorsement Next step Restart Test a missing quote Semaphore verifies membership. The launcher counts once. Flap sets ",
+        "overflowAt": [],
+        "middle": "Count the Backers Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A New credential 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 15 / 15 Pool created · New Pool 0x52048…bf00b Round B Already counted 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 Full refunds claimed 20 of 20 returned Pinned fork · Flap A sent LP tokens to 0x…dead. B never called launch. Flap Portal BSC 97 · Local fork with synthetic balances. Pause Next step Restart Test a missing quote Semaphore verifies membership. The launcher counts once. Flap ",
+        "final": "Count the Backers Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A New credential 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 15 / 15 Pool created · New Pool 0x52048…bf00b Round B Already counted 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 Full refunds claimed 20 of 20 returned Round C · 15 approvals A · 50% needs 1,500 / C · 25% needs 3,000 C refunded Pinned fork A sent LP tokens to 0x…dead. B and C returned principal. No public launch. Replay Next step Restart Test a missing quote Semaphore verifies members",
+        "changed": true,
+        "evidence": "Close Pinned fork evidence Local execution against BSC testnet state at block 150518514. Synthetic balances and members. No public launch or transactions. Semaphore · 48 verified proofs Group of 20 credentials. The second wallet in B submitted a fresh valid proof with an already used nullifier. Wallets and deposit times stay public. Issuers can collude. Warm proofs · 47 samples 160.8 ms median / 209.2 ms p95 Flap Pool Launch · v1.3.0 Read on 2026-12-25T10:23:17.131Z. Portal quote of $600 per test BNB. Each fork round used 20 × 0.166666666666666666 test BNB. The illustration rounds this to 2,000 units. Portal 0x000042108465206185A077Edc3F3fd2b49060000 A · Pool on fork 0x52048834d3387F28F2b9217Fc4d04996FA7bf00b A · Token 0x6352fd0BDd3095B92AfF6Fc570DA48ff56877777 LP at 0x…dead 1290994448735805624811 base units Pool allocation 500,000, reserve 500,000. All 20 A claims and all 40 B and C refunds were checked locally. No public transaction IDs. Reproduction and raw logs",
+        "evidenceOpened": true,
+        "fault": "Count the Backers Inspect evidence Twenty wallets funded each round. Which one can launch? 2,000 units per round 20 × 100 each Illustration Deposits stay fixed. Each round needs 15 distinct credentials. Round A New credential 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 15 / 15 Pool created · New Pool 0x52048…bf00b Round B Already counted 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 14 / 15 Full refunds claimed 20 of 20 returned Fault injection No price. Hold the launch. Refund after expiry. Hold Local test The original fork record stays intact. Replay Next step Restart Test a missing quote Semaphore verifies membership. The launcher counts once. Flap sets liq",
+        "faultChanged": true,
+        "restart": true
+      }
+    ],
+    "appStatus": "verified",
+    "video": {
+      "url": "https://count-the-backers-kyuminkim.vercel.app/pitch.mp4",
+      "checkedAt": "2026-12-25T10:46:56.897Z",
+      "status": "verified",
+      "http": 200,
+      "mime": "video/mp4",
+      "length": 5871111,
+      "expectedDuration": 135,
+      "localSha256": "9a944c97675ad568802b75aa29c86d95b632c2991908d377f72d6ac77b063826",
+      "remoteSha256": "9a944c97675ad568802b75aa29c86d95b632c2991908d377f72d6ac77b063826",
+      "matchesLocal": true,
+      "directHttp": 200,
+      "duration": 135,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "end": 135,
+      "played": [
+        0,
+        135
+      ],
+      "decoded": 4050,
+      "dropped": 2931,
+      "ended": true,
+      "method": "Signed-out Chrome. Muted 8× playback to ended. Remote SHA-256 checked against the locally reviewed encode when available."
+    }
+  }
+}
