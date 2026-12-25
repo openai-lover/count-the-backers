@@ -1,8 +1,8 @@
-# Account check · BLOCKED
+# Account check · SUBMITTED
 
 2026-12-25 UTC · [Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136419965679153447) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+HackQuest confirmed [Count the Backers](https://www.hackquest.io/ko/projects/Count-the-Backers) in the Flap track of BNB Privacy Hackathon on 25 December 2026 at 16:04 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
 All 14 public Portal previews matched the model, including 12 boundary cases. The local BSC testnet fork produced one successful launch and two refund rounds with synthetic funds and memberships. [Testnet evidence](../evidence/testnet/README.md).
 

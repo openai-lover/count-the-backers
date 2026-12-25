@@ -2,7 +2,7 @@
 
 ## HackQuest entry fields
 
-BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC
 
 Project — Count the Backers
 
@@ -18,9 +18,19 @@ Video pitch URL — https://count-the-backers-kyuminkim.vercel.app/pitch.mp4
 
 Custom Track — Flap
 
-HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+HackQuest confirmed [Count the Backers](https://www.hackquest.io/ko/projects/Count-the-Backers) in the Flap track of BNB Privacy Hackathon on 25 December 2026 at 16:04 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
 All 14 public Portal previews matched the model, including 12 boundary cases. The local BSC testnet fork produced one successful launch and two refund rounds with synthetic funds and memberships. [Testnet evidence](../evidence/testnet/README.md).
+
+## Saved project profile
+
+Twenty wallets fund a launch. Repeat one supporter credential and the outcome changes. Then watch a valid vote miss the Flap liquidity floor.
+
+Count the Backers separates private endorsements from deposits. Replay three rounds on a BSC testnet fork. A repeated Semaphore credential cannot add a vote. A passing vote still needs enough liquidity for the Flap Portal. If liquidity falls short, backers can reclaim principal after expiry.
+
+All 48 local Semaphore proofs verified. Fourteen public Portal previews matched, including twelve boundary cases. One successful launch and two refund rounds ran on a local fork with synthetic funds and memberships. A credential cannot guarantee that every supporter is a different person. Public launch and real enrollment remain untested.
+
+KYUMIN KIM is the solo builder of Count the Backers. I designed the use case and used OpenAI Codex for implementation, tests and English demo production.
 
 ## Supporting project description
 
