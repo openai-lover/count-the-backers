@@ -1,0 +1,37 @@
+{
+  "name": "count-the-backers",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/archivo": "^5.3.1",
+    "@fontsource/archivo-narrow": "^5.3.1",
+    "@foundry-rs/anvil": "^1.7.1",
+    "@foundry-rs/forge": "^1.7.1",
+    "@openzeppelin/contracts": "^5.6.1",
+    "@semaphore-protocol/contracts": "^4.14.5",
+    "@semaphore-protocol/group": "^4.14.5",
+    "@semaphore-protocol/identity": "^4.14.5",
+    "@semaphore-protocol/proof": "^4.14.5",
+    "@types/node": "^26.6.12",
+    "solady": "^0.1.27",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "viem": "^2.58.15",
+    "vite": "^8.4.6"
+  },
+  "scripts": {
+    "build": "vite build --base=./",
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "forge fmt --check contracts tests",
+    "test": "node --import tsx --test tests/*.test.ts && forge build --skip test",
+    "probe": "node scripts/probe.mjs",
+    "verify:case": "node --import tsx scripts/verify.ts",
+    "fork": "forge test --fork-url \"${BSC_TESTNET_RPC_URL:-https://bsc-testnet-rpc.publicnode.com}\" --fork-block-number \"${FORK_BLOCK:-150518514}\" -vv"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}

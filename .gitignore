@@ -6,3 +6,4 @@ out/
 !.env.example
 *.private.*
 broadcast/
+media/pitch.mp4

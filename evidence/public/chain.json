@@ -1,0 +1,91 @@
+{
+  "observedAt": "2026-12-25T10:23:17.131Z",
+  "chainId": 97,
+  "blockNumber": "150518514",
+  "hash": "0xc02fd77382a235ad0f1c9ac8dc3d84ba78f3d556297b6f4a236b0be82e3ecfc1",
+  "kind": "BSC testnet read only",
+  "records": [
+    {
+      "label": "codeHash 0x000042108465206185A077Edc3F3fd2b49060000",
+      "result": "0xf5a9ead14a31547414737df131df22891bd5f2ddd144196d8c99b6c2c5cb8a73",
+      "elapsedMs": 45.9
+    },
+    {
+      "label": "EIP1967 implementation slot 0x000042108465206185A077Edc3F3fd2b49060000",
+      "result": "0x0000000000000000000000001918b818cb7b175b23e643660da77ca827b74d14",
+      "elapsedMs": 47.3
+    },
+    {
+      "label": "codeHash 0x1918b818cb7b175b23e643660da77ca827b74d14",
+      "result": "0x0daea055c1425bf1cc579ad62fcb8520463a6aff73163f5322916d4f544cbbe9",
+      "elapsedMs": 315.9
+    },
+    {
+      "label": "version() view returns (string)",
+      "result": "v1.3.0",
+      "elapsedMs": 136.9
+    },
+    {
+      "label": "SALT_LOCK_FEE() view returns (uint256)",
+      "result": "5000000000000000",
+      "elapsedMs": 48.6
+    },
+    {
+      "label": "featureFlags() view returns (uint256)",
+      "result": "0",
+      "elapsedMs": 77.9
+    },
+    {
+      "label": "launchQuoteConfig(uint8,address) view returns (bool,uint256)",
+      "result": [
+        true,
+        "600000000000000000000"
+      ],
+      "elapsedMs": 44.7
+    },
+    {
+      "label": "graduationFloorV2((address,uint256,uint256,uint256,uint256,address)) view returns ((bool,uint256,uint256,uint16,bool,uint256))",
+      "result": [
+        false,
+        "3000000000000000000000",
+        "1999999999999999992000",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "elapsedMs": 44.9
+    },
+    {
+      "label": "graduationFloorV2((address,uint256,uint256,uint256,uint256,address)) view returns ((bool,uint256,uint256,uint16,bool,uint256))",
+      "result": [
+        false,
+        "6000000000000000000000",
+        "1999999999999999992000",
+        10000,
+        false,
+        "3000000000000000000000"
+      ],
+      "elapsedMs": 45.9
+    }
+  ],
+  "portal": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "unitWei": "166666666666666666",
+  "nativeUsdWad": "600000000000000000000",
+  "mode": "Unregistered preview only • no launcher multiplier",
+  "share50": {
+    "graduation": false,
+    "graduateUsdWad": "3000000000000000000000",
+    "quoteUsdWad": "1999999999999999992000",
+    "multiplierBps": 10000,
+    "creation": true,
+    "createUsdWad": "1500000000000000000000"
+  },
+  "share25": {
+    "graduation": false,
+    "graduateUsdWad": "6000000000000000000000",
+    "quoteUsdWad": "1999999999999999992000",
+    "multiplierBps": 10000,
+    "creation": false,
+    "createUsdWad": "3000000000000000000000"
+  }
+}

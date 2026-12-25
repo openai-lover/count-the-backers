@@ -1,0 +1,55 @@
+import '@fontsource/archivo-narrow/latin-700.css'
+import '@fontsource/archivo/latin-400.css'
+import '@fontsource/archivo/latin-600.css'
+import './style.css'
+import {player} from './player.ts'
+import {classify,WAD} from './model.ts'
+import chain from '../evidence/public/chain.json'
+import proof from '../evidence/public/prover.json'
+import logs from '../evidence/public/fork.txt?raw'
+const pool=/Pool: (0x[a-fA-F0-9]{40})/.exec(logs)?.[1]||''
+const token=/Token: (0x[a-fA-F0-9]{40})/.exec(logs)?.[1]||''
+const launchers=Array.from(logs.matchAll(/Registered Launcher: (0x[a-fA-F0-9]{40})/g),i=>i[1])
+const votes=Array.from(logs.matchAll(/Endorsements: (\d+)/g),i=>Number(i[1]))
+const burned=logs.match(/LP at dead address: (\d+)/)?.[1]
+const available=pool&&token&&launchers.length===3&&votes.join()==='15,14,15'&&burned
+const short=(v:string)=>v.slice(0,7)+'…'+v.slice(-5)
+const floor=(w:string)=>Number(BigInt(w)/WAD).toLocaleString('en-US')
+const at=(s:string)=>document.querySelector<HTMLElement>(s)!
+document.title='Count the Backers · Club editions'
+at('main').innerHTML=`
+<header><div class="logo"><svg width="44" height="35" viewBox="0 0 44 35" aria-hidden="true"><g fill="currentColor"><path d="M0 12h4v23H0zm7-8h4v31H7zm7 4h4v27h-4zm7-8h4v35h-4zm7 11h4v24h-4z"/><path d="m33 20 4 4 5-8 2 2-7 12-6-7z"/></g></svg>Count the Backers</div><span>Creators’ club &nbsp; / &nbsp; Edition 01</span><button data-evidence>Inspect evidence</button></header>
+<div class="headline"><h1>Twenty wallets funded each round.<br>Which one can launch?</h1><div class="amount"><strong>2,000</strong><div>units per round <br>20 × 100 each</div></div></div>
+<div class="origin"><b>Illustration</b><span>Deposits stay fixed. Each round needs 15 distinct credentials.</span></div>
+<section id="results" aria-live="polite"></section>
+<nav id="transport" aria-label="Replay controls"></nav>
+<footer><b>Semaphore</b> verifies membership. The launcher counts once. <b>Flap</b> sets liquidity floors and creates the pool.<br>Funders can claim their share or a refund regardless of endorsement. No public sale.</footer>`
+const evidence=`<h2 id="modal">Pinned fork evidence</h2><p>Local execution against BSC testnet state at block ${chain.blockNumber}. Synthetic balances and members. No public launch or transactions.</p>
+<h3>Semaphore · 48 verified proofs</h3><p>Group of 20 credentials. The second wallet in B submitted a fresh valid proof with an already used nullifier. Wallets and deposit times stay public. Issuers can collude.</p>
+<div class="line"><b>Warm proofs · ${proof.warm.n} samples</b><span>${proof.warm.medianMs} ms median / ${proof.warm.p95Ms} ms p95</span></div>
+<h3>Flap Pool Launch · v1.3.0</h3><p>Read on ${chain.observedAt}. Portal quote of $600 per test BNB. Each fork round used 20 × 0.166666666666666666 test BNB. The illustration rounds this to 2,000 units.</p>
+<div class="line"><b>Portal</b><a href="https://testnet.bscscan.com/address/${chain.portal}" target="_blank" rel="noreferrer">${chain.portal}</a></div>
+<div class="line"><b>A · Pool on fork</b><code>${pool}</code></div><div class="line"><b>A · Token</b><code>${token}</code></div>
+<div class="line"><b>LP at 0x…dead</b><code>${burned} base units</code></div>
+<p>Pool allocation 500,000, reserve 500,000. All 20 A claims and all 40 B and C refunds were checked locally. No public transaction IDs.</p>
+<details><summary>Reproduction and raw logs</summary><p>Run <code>npm run verify:case</code> for proof checks and <code>npm run fork</code> with an archive RPC to repeat the launch.</p><pre>${logs}</pre></details>`
+function ticket(a:boolean,n:number){
+ const ready=n>=2,closed=n>=3,ok=ready&&a,origin=closed&&available
+ const total=ready?votes[a?0:1]??14:14
+ const outcome=classify(2000n*WAD,5000n,10000n,total,false)
+ return `<article class="${ready&&!a?'rust':''}"><div class="who"><h2>Round ${a?'A':'B'}</h2><b>${ready?(a?'New credential':'Already counted'):'Awaiting final proof'}</b></div>
+ <div class="marks"><div class="punches" aria-hidden="true">${Array.from({length:15},(_,i)=>`<i class="${i<14||ok?'filled':ready?'duplicate':'empty'}">${i+1}</i>`).join('')}</div>
+ <strong>${total}<small> / 15</small></strong></div>
+ <div class="answer"><span>${origin?(a?'Pool created · '+outcome:'Full refunds claimed'):'50% pool supply'}</span><b>${origin?(a?'Pool '+short(pool):'20 of 20 returned'):(closed?'Evidence pending':'20 funded wallets')}</b></div></article>`
+}
+function frame(n:number){
+ const fault=n<0
+ if(fault)n=5
+ at('[data-fault]').textContent='Test a missing quote'
+ at('#results').innerHTML=`<div class="pair">${ticket(true,n)}${ticket(false,n)}</div>
+ <aside class="${fault?'fault':''}">${n<4?
+ `<b>${n<2?'Final endorsement':n===2?'One credential, one vote':'Pinned fork · Flap'}</b><span>${n<2?'Can a second wallet count twice?':n===2?'A fresh proof can still reuse a credential.': 'A sent LP tokens to 0x…dead. B never called launch.'}</span>`:
+ `<b>${fault?'Fault injection':'Round C · 15 approvals'}</b><span>${fault?'No price. Hold the launch. Refund after expiry.':'A · 50% needs '+floor(chain.share50.createUsdWad)+' &nbsp; / &nbsp; C · 25% needs '+floor(chain.share25.createUsdWad)}</span><strong>${fault?'Hold':'C refunded'}</strong>`}</aside>
+ <div class="context"><b>${n===0?'Ready':n===1?'Comparing':n===2?'Semaphore':n===3?'Flap Portal':fault?'Local test':'Pinned fork'}</b><span>${n<3?'Synthetic club roster. No wallet needed.':n<4?'BSC 97 · Local fork with synthetic balances.':fault?'The original fork record stays intact.':'A sent LP tokens to 0x…dead. B and C returned principal. No public launch.'}</span></div>`
+}
+player('Replay the final endorsement',[0,5,5,6,6],frame,evidence)
