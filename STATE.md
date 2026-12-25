@@ -6,7 +6,7 @@
 
 HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
 
-Fourteen public Portal previews matched the boundary checks. The three launches remain fork exercises. [Testnet evidence](../evidence/testnet/README.md).
+All 14 public Portal previews matched the model, including 12 boundary cases. The local BSC testnet fork produced one successful launch and two refund rounds with synthetic funds and memberships. [Testnet evidence](evidence/testnet/README.md).
 
 See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
