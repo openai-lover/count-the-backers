@@ -1,0 +1,33 @@
+✔ 144,024 synthetic states independently compared with ceiling division (54.071042ms)
+✔ every public example and one minimum unit on either side (0.281709ms)
+✔ scope, commitment root, message, verified proof, funded wallet, nullifier and wallet reuse (0.21825ms)
+✔ CLI rejects misattribution, modified data and unsupported chain, holds incomplete evidence (2385.4955ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2547.294417
+[PASS] test_threeRounds() (gas: 137289941)
+  Factory: 0x8d227978cac2CC688bA9DA85Aa367F4Cff60a405
+  Registered Launcher: 0x39fd20C5E548d6B0283D981d483E3f60Ef4B40d2
+  Endorsements: 15
+  Create floor USD: 1500
+  Token: 0x6352fd0BDd3095B92AfF6Fc570DA48ff56877777
+  Pool: 0x52048834d3387F28F2b9217Fc4d04996FA7bf00b
+  LP at dead address: 1290994448735805624811
+  Reserve: 500000000000000000000000
+  Held after claims: 0
+  Registered Launcher: 0xCd2449241CbBf308Ab85eC81595D1BeEd5fC51DB
+  Endorsements: 14
+  Create floor USD: 1500
+  Held after claims: 0
+  Registered Launcher: 0x969Cbc40b93309a1713a7B2d108c01d4E31542dD
+  Endorsements: 15
+  Create floor USD: 3000
+  Held after claims: 0
+Ran 1 test suite in 501.60ms (411.54ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)
+verified — pinned local EVM execution only. Public transactions inconclusive.
+cc2441d4d8620510c7f201c0d53694236358db6569059a3030f4cdec030afb51  dist/index.html

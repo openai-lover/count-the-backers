@@ -18,6 +18,7 @@ interface Vm {
     function recordLogs() external;
     function getRecordedLogs() external returns (Log[] memory);
     function deal(address, uint256) external;
+    function etch(address, bytes calldata) external;
     function prank(address) external;
     function expectRevert() external;
     function expectRevert(bytes4) external;
@@ -178,7 +179,15 @@ contract ClubTest {
                 b.deposit{value: unit}();
             }
             require(b.raised() == 20 * unit && b.token() == address(0));
+            vm.expectRevert();
+            b.close();
             vm.warp(t.fundBy);
+            vm.expectRevert();
+            vm.prank(wallet(0));
+            b.deposit();
+            vm.expectRevert();
+            vm.prank(wallet(0));
+            b.initializeDistribution(address(this), 1, "", bytes32(0));
             for (uint256 i = 0; i < 15; i++) {
                 ISemaphore.SemaphoreProof memory p = proofs[(r - 1) * 16 + i];
                 require(sem.verifyProof(group, p), "proof rejected");
@@ -193,6 +202,8 @@ contract ClubTest {
             vm.prank(wallet(16));
             b.endorse(proofs[0]);
             vm.warp(t.closeAt);
+            b.close();
+            vm.expectRevert();
             b.close();
             emit log_named_uint("Endorsements", b.votes());
             Lens.Result memory result = Lens(portal)
@@ -214,16 +225,36 @@ contract ClubTest {
                     abi.encodeWithSignature("LaunchLiquidityTooLow(uint256,uint256)", result.raised, result.createFloor)
                 );
                 b.launch();
+                require(b.status() == Backers.Status.Ready && b.token() == address(0));
+                vm.warp(t.launchBy - 1);
+                vm.expectRevert(
+                    abi.encodeWithSignature("LaunchLiquidityTooLow(uint256,uint256)", result.raised, result.createFloor)
+                );
+                b.launch();
+                vm.expectRevert();
+                b.expire();
                 vm.warp(t.launchBy);
                 vm.expectRevert(Backers.Unavailable.selector);
                 b.launch();
                 b.expire();
             }
+            vm.expectRevert(Backers.Unavailable.selector);
+            vm.prank(wallet(21));
+            b.claim();
+            if (r != 1) {
+                // A synthetic receiver refuses native transfers then accepts its own retry.
+                vm.etch(wallet(0), hex"60006000fd");
+                vm.expectRevert();
+                vm.prank(wallet(0));
+                b.claim();
+                require(!b.claimed(wallet(0)) && b.returned() == 0 && address(b).balance == b.raised());
+                vm.etch(wallet(0), "");
+            }
             for (uint256 i = 0; i < 20; i++) {
                 vm.prank(wallet(i));
                 b.claim();
                 if (r == 1) require(IERC20(b.token()).balanceOf(wallet(i)) == b.reserve() / 20);
-                else require(wallet(i).balance == unit);
+                else require(wallet(i).balance == unit && address(b).balance + b.returned() == b.raised());
             }
             vm.prank(wallet(0));
             vm.expectRevert(Backers.Unavailable.selector);
@@ -241,6 +272,7 @@ contract ClubTest {
         bool launched;
         bool distributed;
         bool graduated;
+        bool liquidity;
         uint256 minted;
         for (uint256 i = 0; i < logs.length; i++) {
             if (logs[i].topics.length == 0) continue;
@@ -256,6 +288,12 @@ contract ClubTest {
                     && logs[i].topics.length == 3 && logs[i].topics[1] == 0
                     && logs[i].topics[2] == bytes32(uint256(0xdead))
             ) minted += abi.decode(logs[i].data, (uint256));
+            if (logs[i].emitter == b.pool() && key == keccak256("Mint(address,uint256,uint256)")) {
+                require(logs[i].topics.length == 2 && logs[i].topics[1] == bytes32(uint256(uint160(portal))));
+                (uint256 amount0, uint256 amount1) = abi.decode(logs[i].data, (uint256, uint256));
+                require(amount0 == 500_000 ether && amount1 == b.raised());
+                liquidity = true;
+            }
             if (logs[i].emitter == portal && key == keccak256("FlapTokenGraduated(address)")) graduated = true;
             if (logs[i].emitter == address(b) && key == keccak256("FlapDistributionInitialized(address,uint256)")) {
                 (address asset, uint256 amount) = abi.decode(logs[i].data, (address, uint256));
@@ -263,7 +301,7 @@ contract ClubTest {
                 distributed = true;
             }
         }
-        require(launched && distributed && !graduated, "events");
+        require(launched && distributed && liquidity && !graduated, "events");
         require(b.votes() == 15 && b.status() == Backers.Status.Launched);
         require(Lens(portal).getLaunchToken(b.token()).pool == b.pool());
         emit log_named_address("Token", b.token());
@@ -273,6 +311,11 @@ contract ClubTest {
         emit log_named_uint("LP at dead address", deadLP);
         emit log_named_uint("Reserve", b.reserve());
         require(IERC20(b.token()).balanceOf(b.pool()) == 500_000 ether);
+        address issued = b.token();
+        uint256 amount = b.reserve();
+        vm.expectRevert();
+        vm.prank(portal);
+        b.initializeDistribution(issued, amount, "", bytes32(0));
         vm.expectRevert();
         b.launch();
         vm.expectRevert();
