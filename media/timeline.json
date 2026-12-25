@@ -1,33 +1,178 @@
 {
-  "title":"Count the Backers | Who can launch?",
-  "duration":135,
-  "actions":[[0.4,"click","[data-run]"],[39,"click","[data-evidence]"],[83,"click","[data-close]"],[94,"click","[data-fault]"],[103,"click","[data-restart]"],[104,"click","[data-run]"]],
-  "captions":[
-    [0,5,"Twenty wallets fund each round. Which one can launch?"],
-    [5,10,"A gets a new endorsement. B repeats a credential."],
-    [10,16,"On our testnet fork, A launches and B returns every deposit."],
-    [16,22,"C has fifteen approvals too. Why does Flap hold it back?"],
-    [22,28,"In this illustration, every round raises two thousand units."],
-    [28,33,"A puts half the supply in the pool and clears the floor."],
-    [33,39,"C commits one quarter. Its floor doubles to three thousand."],
-    [39,45,"Our club uses Semaphore to prove membership against a fixed roster."],
-    [45,51,"The proof hides which entry belongs to the depositing wallet."],
-    [51,57,"A second wallet can prove membership, but its repeat marker matches."],
-    [57,62,"We tested all three launchers on a pinned BNB testnet fork."],
-    [62,67,"These members and balances are synthetic. No public sale took place."],
-    [67,72,"Flap checks the liquidity floor and creates the token and pool."],
-    [72,78,"Liquidity tokens go to the dead address in that same transaction."],
-    [78,83,"The launcher receives the other half for its twenty depositors."],
-    [83,88,"Each depositor claims one twentieth of the reserve in A."],
-    [88,94,"Every depositor in B gets their principal back exactly once."],
-    [94,99,"If the price is missing, this rehearsal holds the launch."],
-    [99,104,"Once time runs out, a stalled round can open refunds."],
-    [104,109,"Wallets, amounts and timing stay visible to an observer."],
-    [109,115,"The club still has to issue just one credential per member."],
-    [115,120,"The launcher counts approvals. Flap handles liquidity and issuance."],
-    [120,125,"These are separate rounds with terms fixed before funding."],
-    [125,130,"All three share one question. Can the club release this edition?"],
-    [130,135,"Replay the final endorsement and inspect the fork evidence."]
+  "title": "Count the Backers | Who can launch?",
+  "duration": 135,
+  "actions": [
+    [
+      0.4,
+      "click",
+      "[data-run]"
+    ],
+    [
+      39,
+      "click",
+      "[data-evidence]"
+    ],
+    [
+      83,
+      "click",
+      "[data-close]"
+    ],
+    [
+      94,
+      "click",
+      "[data-fault]"
+    ],
+    [
+      103,
+      "click",
+      "[data-restart]"
+    ],
+    [
+      104,
+      "click",
+      "[data-run]"
+    ]
   ],
-  "thumb":24,"checks":[3,12,24,57,92,134],"viewport":[1440,720],"replayHz":2
+  "captions": [
+    [
+      0,
+      5,
+      "Twenty wallets fund each round. Which one can launch?"
+    ],
+    [
+      5,
+      10,
+      "A gets a new endorsement. B repeats a credential."
+    ],
+    [
+      10,
+      16,
+      "On our testnet fork, A launches and B returns every deposit."
+    ],
+    [
+      16,
+      22,
+      "C has fifteen approvals too. Why does Flap hold it back?"
+    ],
+    [
+      22,
+      28,
+      "In this illustration, every round raises two thousand units."
+    ],
+    [
+      28,
+      33,
+      "A puts half the supply in the pool and clears the floor."
+    ],
+    [
+      33,
+      39,
+      "C commits one quarter. Its floor doubles to three thousand."
+    ],
+    [
+      39,
+      45,
+      "Our club uses Semaphore to prove membership against a fixed roster."
+    ],
+    [
+      45,
+      51,
+      "The proof hides which entry belongs to the depositing wallet."
+    ],
+    [
+      51,
+      57,
+      "A second wallet can prove membership, but its repeat marker matches."
+    ],
+    [
+      57,
+      62,
+      "We tested all three launchers on a pinned BNB testnet fork."
+    ],
+    [
+      62,
+      67,
+      "These members and balances are synthetic. No public sale took place."
+    ],
+    [
+      67,
+      72,
+      "Flap checks the liquidity floor and creates the token and pool."
+    ],
+    [
+      72,
+      78,
+      "Liquidity tokens go to the dead address in that same transaction."
+    ],
+    [
+      78,
+      83,
+      "The launcher receives the other half for its twenty depositors."
+    ],
+    [
+      83,
+      88,
+      "Each depositor claims one twentieth of the reserve in A."
+    ],
+    [
+      88,
+      94,
+      "Every depositor in B gets their principal back exactly once."
+    ],
+    [
+      94,
+      99,
+      "If the price is missing, this rehearsal holds the launch."
+    ],
+    [
+      99,
+      104,
+      "Once time runs out, a stalled round can open refunds."
+    ],
+    [
+      104,
+      109,
+      "Wallets, amounts and timing stay visible to an observer."
+    ],
+    [
+      109,
+      115,
+      "The club still has to issue just one credential per member."
+    ],
+    [
+      115,
+      120,
+      "The launcher counts approvals. Flap handles liquidity and issuance."
+    ],
+    [
+      120,
+      125,
+      "These are separate rounds with terms fixed before funding."
+    ],
+    [
+      125,
+      130,
+      "All three share one question. Can the club release this edition?"
+    ],
+    [
+      130,
+      135,
+      "Replay the final endorsement and inspect the fork evidence."
+    ]
+  ],
+  "thumb": 24,
+  "checks": [
+    3,
+    12,
+    24,
+    57,
+    92,
+    134
+  ],
+  "viewport": [
+    1440,
+    720
+  ],
+  "replayHz": 2,
+  "website": "count-the-backers-kyuminkim.vercel.app"
 }

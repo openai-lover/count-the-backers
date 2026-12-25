@@ -1,0 +1,499 @@
+{
+  "slug": "count-the-backers",
+  "start": "2026-12-25T10:37:54.930Z",
+  "browser": "Google Chrome 159.0.8154.113",
+  "runtime": "v25.9.0",
+  "platform": "darwin-arm64",
+  "source": "Isolated loopback server, production dist, browser profile without authentication. Key actions and SDK calls not requested.",
+  "headers": [],
+  "indexHash": "cc2441d4d8620510c7f201c0d53694236358db6569059a3030f4cdec030afb51",
+  "filesHash": "e53c9848897f012c2adb895ea14f410901b488e4d0f3bde623b9c064d463810d",
+  "capture": "Full-page screenshots at each CSS viewport. A paused browser clock advances only the replay timeline during captures. Performance samples use a separate page with a real clock.",
+  "reversalSeconds": 8,
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "states": [
+        {
+          "state": "initial",
+          "file": "1440x900-initial.png",
+          "docWidth": 1440,
+          "docHeight": 900,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": null,
+          "matchesExpected": null
+        },
+        {
+          "state": "reversal",
+          "file": "1440x900-reversal.png",
+          "docWidth": 1440,
+          "docHeight": 900,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "final",
+          "file": "1440x900-final.png",
+          "docWidth": 1440,
+          "docHeight": 900,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "fault",
+          "file": "1440x900-fault.png",
+          "docWidth": 1440,
+          "docHeight": 900,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "evidence",
+          "file": "1440x900-evidence.png",
+          "docWidth": 1440,
+          "docHeight": 900,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 1,
+          "changedFromPrior": true,
+          "matchesExpected": null
+        }
+      ],
+      "evidenceVisible": true,
+      "restartRestoresText": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "states": [
+        {
+          "state": "initial",
+          "file": "1280x720-initial.png",
+          "docWidth": 1280,
+          "docHeight": 720,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": null,
+          "matchesExpected": null
+        },
+        {
+          "state": "reversal",
+          "file": "1280x720-reversal.png",
+          "docWidth": 1280,
+          "docHeight": 720,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "final",
+          "file": "1280x720-final.png",
+          "docWidth": 1280,
+          "docHeight": 720,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "fault",
+          "file": "1280x720-fault.png",
+          "docWidth": 1280,
+          "docHeight": 720,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "evidence",
+          "file": "1280x720-evidence.png",
+          "docWidth": 1280,
+          "docHeight": 720,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 1,
+          "changedFromPrior": true,
+          "matchesExpected": null
+        }
+      ],
+      "evidenceVisible": true,
+      "restartRestoresText": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "states": [
+        {
+          "state": "initial",
+          "file": "390x844-initial.png",
+          "docWidth": 390,
+          "docHeight": 848,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": null,
+          "matchesExpected": null
+        },
+        {
+          "state": "reversal",
+          "file": "390x844-reversal.png",
+          "docWidth": 390,
+          "docHeight": 848,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "final",
+          "file": "390x844-final.png",
+          "docWidth": 390,
+          "docHeight": 900,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "fault",
+          "file": "390x844-fault.png",
+          "docWidth": 390,
+          "docHeight": 883,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "evidence",
+          "file": "390x844-evidence.png",
+          "docWidth": 390,
+          "docHeight": 883,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": null
+        }
+      ],
+      "evidenceVisible": true,
+      "restartRestoresText": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "states": [
+        {
+          "state": "initial",
+          "file": "360x800-initial.png",
+          "docWidth": 360,
+          "docHeight": 869,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": null,
+          "matchesExpected": null
+        },
+        {
+          "state": "reversal",
+          "file": "360x800-reversal.png",
+          "docWidth": 360,
+          "docHeight": 869,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "final",
+          "file": "360x800-final.png",
+          "docWidth": 360,
+          "docHeight": 922,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "fault",
+          "file": "360x800-fault.png",
+          "docWidth": 360,
+          "docHeight": 904,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": true
+        },
+        {
+          "state": "evidence",
+          "file": "360x800-evidence.png",
+          "docWidth": 360,
+          "docHeight": 904,
+          "overflowPx": 0,
+          "clipped": [],
+          "smallTargets": 0,
+          "changedFromPrior": true,
+          "matchesExpected": null
+        }
+      ],
+      "evidenceVisible": true,
+      "restartRestoresText": true
+    }
+  ],
+  "errors": [],
+  "blockedExternal": 0,
+  "httpErrors": [],
+  "warnings": [],
+  "feedback": {
+    "scope": "Local input feedback only, separate from SDK latency. Trusted click capture to second animation frame with changed visible page text, repeat via Restart. First sample is first interaction after load.",
+    "attempted": 30,
+    "success": 30,
+    "failed": 0,
+    "first": {
+      "ms": 47.6,
+      "changed": true
+    },
+    "medianMs": 31.2,
+    "p95Ms": 31.9,
+    "samples": [
+      {
+        "ms": 47.6,
+        "changed": true
+      },
+      {
+        "ms": 31.4,
+        "changed": true
+      },
+      {
+        "ms": 31.3,
+        "changed": true
+      },
+      {
+        "ms": 31.6,
+        "changed": true
+      },
+      {
+        "ms": 31.7,
+        "changed": true
+      },
+      {
+        "ms": 30.3,
+        "changed": true
+      },
+      {
+        "ms": 31.3,
+        "changed": true
+      },
+      {
+        "ms": 31.2,
+        "changed": true
+      },
+      {
+        "ms": 30.7,
+        "changed": true
+      },
+      {
+        "ms": 31.4,
+        "changed": true
+      },
+      {
+        "ms": 31.2,
+        "changed": true
+      },
+      {
+        "ms": 31.4,
+        "changed": true
+      },
+      {
+        "ms": 31.7,
+        "changed": true
+      },
+      {
+        "ms": 31.2,
+        "changed": true
+      },
+      {
+        "ms": 31.2,
+        "changed": true
+      },
+      {
+        "ms": 31.8,
+        "changed": true
+      },
+      {
+        "ms": 31.4,
+        "changed": true
+      },
+      {
+        "ms": 31.2,
+        "changed": true
+      },
+      {
+        "ms": 30.7,
+        "changed": true
+      },
+      {
+        "ms": 30.9,
+        "changed": true
+      },
+      {
+        "ms": 30.8,
+        "changed": true
+      },
+      {
+        "ms": 30.5,
+        "changed": true
+      },
+      {
+        "ms": 31.9,
+        "changed": true
+      },
+      {
+        "ms": 30.3,
+        "changed": true
+      },
+      {
+        "ms": 29.8,
+        "changed": true
+      },
+      {
+        "ms": 31,
+        "changed": true
+      },
+      {
+        "ms": 30.2,
+        "changed": true
+      },
+      {
+        "ms": 30.8,
+        "changed": true
+      },
+      {
+        "ms": 31.4,
+        "changed": true
+      },
+      {
+        "ms": 30.8,
+        "changed": true
+      }
+    ]
+  },
+  "keyboard": {
+    "tabCount": 2,
+    "runFocused": true,
+    "enterChangedText": true,
+    "reducedMotion": true,
+    "activeAnimations": 0
+  },
+  "zoom": {
+    "scope": "200% layout equivalent at 1280×720 by halving the CSS viewport and doubling DPR. Browser UI zoom not toggled.",
+    "docWidth": 640,
+    "docHeight": 826,
+    "overflowPx": 0,
+    "clipped": [],
+    "smallTargets": 0
+  },
+  "hardReload": true,
+  "axe": {
+    "version": "4.14.1",
+    "initial": {
+      "passRules": [
+        "button-name",
+        "color-contrast",
+        "document-title",
+        "duplicate-id-aria",
+        "html-has-lang",
+        "region",
+        "target-size"
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(1)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(2)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(3)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(4)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(5)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(6)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(7)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(8)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(9)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(10)"
+          ],
+          "total": 36
+        }
+      ]
+    },
+    "fault": {
+      "passRules": [
+        "button-name",
+        "color-contrast",
+        "document-title",
+        "duplicate-id-aria",
+        "html-has-lang",
+        "region",
+        "target-size"
+      ],
+      "violations": [],
+      "incomplete": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            "article:nth-child(1) > .who > b",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(1)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(2)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(3)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(4)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(5)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(6)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(7)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(8)",
+            "article:nth-child(1) > .marks > .punches[aria-hidden=\"true\"] > .filled:nth-child(9)"
+          ],
+          "total": 35
+        }
+      ]
+    },
+    "evidence": {
+      "passRules": [
+        "button-name",
+        "color-contrast",
+        "duplicate-id-aria",
+        "link-name",
+        "region",
+        "target-size"
+      ],
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  "end": "2026-12-25T10:38:04.078Z"
+}
