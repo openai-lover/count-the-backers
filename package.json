@@ -29,7 +29,8 @@
     "test": "node --import tsx --test tests/*.test.ts && forge build --skip test",
     "probe": "node scripts/probe.mjs",
     "verify:case": "node --import tsx scripts/verify.ts",
-    "fork": "forge test --fork-url \"${BSC_TESTNET_RPC_URL:-https://bsc-testnet-rpc.publicnode.com}\" --fork-block-number \"${FORK_BLOCK:-150518514}\" -vv"
+    "fork": "forge test --fork-url \"${BSC_TESTNET_RPC_URL:-https://bsc-testnet-rpc.publicnode.com}\" --fork-block-number \"${FORK_BLOCK:-150518514}\" -vv",
+    "verify:fork": "node scripts/verify-fork.mjs"
   },
   "engines": {
     "node": ">=22.12"

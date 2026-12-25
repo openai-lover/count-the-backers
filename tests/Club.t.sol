@@ -21,6 +21,7 @@ interface Vm {
     function prank(address) external;
     function expectRevert() external;
     function expectRevert(bytes4) external;
+    function expectRevert(bytes calldata) external;
     function warp(uint256) external;
     function readFile(string calldata) external view returns (string memory);
     function parseJsonBytes(string calldata, string calldata) external pure returns (bytes memory);
@@ -77,7 +78,7 @@ contract ClubTest {
     }
 
     function saltFor(uint256 r) internal pure returns (bytes32) {
-        for (uint256 i = (r << 128);; i++) {
+        for (uint256 i = (r << 128); i < (r << 128) + 1_000_000; i++) {
             bytes32 s = bytes32(i);
             if (
                 uint16(
@@ -87,6 +88,54 @@ contract ClubTest {
                     ) == 0x7777
             ) return s;
         }
+        revert("No salt in test window");
+    }
+
+    function registration(Vm.Log[] memory logs, address launcher, address factory) internal view {
+        uint256 matches;
+        for (uint256 j = 0; j < logs.length; j++) {
+            if (
+                logs[j].emitter != portal || logs[j].topics.length != 1
+                    || logs[j].topics[0] != keccak256("FlapNewLauncherCreated(address,address,address,string)")
+            ) continue;
+            (address registered, address by, address creator, string memory info) =
+                abi.decode(logs[j].data, (address, address, address, string));
+            require(
+                registered == launcher && by == factory && creator == address(this)
+                    && keccak256(bytes(info)) == keccak256(bytes(Backers(launcher).description())),
+                "bad registration"
+            );
+            matches++;
+        }
+        require(matches == 1, "registration missing");
+    }
+
+    struct LaunchData {
+        uint256 nonce;
+        uint256 ts;
+        uint8 version;
+        address quote;
+        uint8 venue;
+        uint256 price;
+        string name;
+        string symbol;
+        string meta;
+        address pool;
+        uint256 supply;
+        uint8 sniper;
+        uint16 maxBuy;
+    }
+
+    function validateLaunch(Vm.Log memory entry, Backers b) internal view {
+        (address asset, uint8 kind, address creator, bytes32 schema, bytes memory detail) =
+            abi.decode(entry.data, (address, uint8, address, bytes32, bytes));
+        require(
+            creator == address(this) && kind == 0 && asset == b.token()
+                && schema == keccak256("DirectLaunchV2(DirectLaunchV2Data)"),
+            "launch schema"
+        );
+        LaunchData memory d = abi.decode(detail, (LaunchData));
+        require(d.pool == b.pool() && d.quote == address(0) && d.supply == 1_000_000 ether, "wrong pool or supply");
     }
 
     function test_threeRounds() external {
@@ -118,7 +167,9 @@ contract ClubTest {
             );
             uint256 fee = hub.SALT_LOCK_FEE();
             vm.deal(address(this), fee);
+            vm.recordLogs();
             Backers b = Backers(hub.newLauncher{value: fee}(address(factory), abi.encode(t)));
+            registration(vm.getRecordedLogs(), address(b), address(factory));
             require(hub.getLauncher(address(b)).launcherFactory == address(factory));
             emit log_named_address("Registered Launcher", address(b));
             for (uint256 i = 0; i < 20; i++) {
@@ -152,48 +203,16 @@ contract ClubTest {
             require(result.create == (r != 3) && !result.graduate);
             emit log_named_uint("Create floor USD", result.createFloor / 1e18);
             if (r == 1) {
-                vm.recordLogs();
-                b.launch();
-                Vm.Log[] memory logs = vm.getRecordedLogs();
-                bool launched;
-                bool distributed;
-                bool graduated;
-                for (uint256 i = 0; i < logs.length; i++) {
-                    if (logs[i].topics.length == 0) continue;
-                    bytes32 key = logs[i].topics[0];
-                    if (
-                        logs[i].emitter == portal
-                            && key == keccak256("FlapDirectLaunched(address,uint8,address,bytes32,bytes)")
-                    ) launched = true;
-                    if (logs[i].emitter == portal && key == keccak256("FlapTokenGraduated(address)")) graduated = true;
-                    if (
-                        logs[i].emitter == address(b)
-                            && key == keccak256("FlapDistributionInitialized(address,uint256)")
-                    ) {
-                        distributed = true;
-                    }
-                }
-                require(launched && distributed && !graduated, "events");
-                require(b.votes() == 15 && b.status() == Backers.Status.Launched);
-                require(Lens(portal).getLaunchToken(b.token()).pool == b.pool());
-                emit log_named_address("Token", b.token());
-                emit log_named_address("Pool", b.pool());
-                uint256 deadLP = IERC20(b.pool()).balanceOf(address(0xdead));
-                require(deadLP > 0, "no LP at dead");
-                emit log_named_uint("LP at dead address", deadLP);
-                emit log_named_uint("Reserve", b.reserve());
-                require(IERC20(b.token()).balanceOf(b.pool()) == 500_000 ether);
-                vm.expectRevert();
-                b.launch();
-                vm.expectRevert();
-                b.expire();
+                this.checkFirst(b);
             } else if (r == 2) {
                 require(b.votes() == 14 && b.status() == Backers.Status.Refundable);
                 vm.expectRevert(Backers.Unavailable.selector);
                 b.launch();
             } else {
                 require(b.status() == Backers.Status.Ready && b.votes() == 15);
-                vm.expectRevert();
+                vm.expectRevert(
+                    abi.encodeWithSignature("LaunchLiquidityTooLow(uint256,uint256)", result.raised, result.createFloor)
+                );
                 b.launch();
                 vm.warp(t.launchBy);
                 vm.expectRevert(Backers.Unavailable.selector);
@@ -212,5 +231,51 @@ contract ClubTest {
             require(r == 1 ? b.distributed() == b.reserve() : b.returned() == b.raised());
             emit log_named_uint("Held after claims", address(b).balance);
         }
+    }
+
+    function checkFirst(Backers b) external {
+        require(msg.sender == address(this));
+        vm.recordLogs();
+        b.launch();
+        Vm.Log[] memory logs = vm.getRecordedLogs();
+        bool launched;
+        bool distributed;
+        bool graduated;
+        uint256 minted;
+        for (uint256 i = 0; i < logs.length; i++) {
+            if (logs[i].topics.length == 0) continue;
+            bytes32 key = logs[i].topics[0];
+            if (
+                logs[i].emitter == portal && key == keccak256("FlapDirectLaunched(address,uint8,address,bytes32,bytes)")
+            ) {
+                validateLaunch(logs[i], b);
+                launched = true;
+            }
+            if (
+                logs[i].emitter == b.pool() && key == keccak256("Transfer(address,address,uint256)")
+                    && logs[i].topics.length == 3 && logs[i].topics[1] == 0
+                    && logs[i].topics[2] == bytes32(uint256(0xdead))
+            ) minted += abi.decode(logs[i].data, (uint256));
+            if (logs[i].emitter == portal && key == keccak256("FlapTokenGraduated(address)")) graduated = true;
+            if (logs[i].emitter == address(b) && key == keccak256("FlapDistributionInitialized(address,uint256)")) {
+                (address asset, uint256 amount) = abi.decode(logs[i].data, (address, uint256));
+                require(asset == b.token() && amount == b.reserve());
+                distributed = true;
+            }
+        }
+        require(launched && distributed && !graduated, "events");
+        require(b.votes() == 15 && b.status() == Backers.Status.Launched);
+        require(Lens(portal).getLaunchToken(b.token()).pool == b.pool());
+        emit log_named_address("Token", b.token());
+        emit log_named_address("Pool", b.pool());
+        uint256 deadLP = IERC20(b.pool()).balanceOf(address(0xdead));
+        require(deadLP > 0 && minted == deadLP, "no LP at dead");
+        emit log_named_uint("LP at dead address", deadLP);
+        emit log_named_uint("Reserve", b.reserve());
+        require(IERC20(b.token()).balanceOf(b.pool()) == 500_000 ether);
+        vm.expectRevert();
+        b.launch();
+        vm.expectRevert();
+        b.expire();
     }
 }

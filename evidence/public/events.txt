@@ -1,0 +1,21 @@
+Ran 1 test for tests/Club.t.sol:ClubTest
+[PASS] test_threeRounds() (gas: 135234356)
+Logs:
+  Factory: 0x8d227978cac2CC688bA9DA85Aa367F4Cff60a405
+  Registered Launcher: 0x39fd20C5E548d6B0283D981d483E3f60Ef4B40d2
+  Endorsements: 15
+  Create floor USD: 1500
+  Token: 0x6352fd0BDd3095B92AfF6Fc570DA48ff56877777
+  Pool: 0x52048834d3387F28F2b9217Fc4d04996FA7bf00b
+  LP at dead address: 1290994448735805624811
+  Reserve: 500000000000000000000000
+  Held after claims: 0
+  Registered Launcher: 0xCd2449241CbBf308Ab85eC81595D1BeEd5fC51DB
+  Endorsements: 14
+  Create floor USD: 1500
+  Held after claims: 0
+  Registered Launcher: 0x969Cbc40b93309a1713a7B2d108c01d4E31542dD
+  Endorsements: 15
+  Create floor USD: 3000
+  Held after claims: 0
+
