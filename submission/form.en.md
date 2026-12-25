@@ -1,5 +1,29 @@
 # Count the Backers
 
+## HackQuest entry fields
+
+BNB Privacy Hackathon · BLOCKED · 2026-12-25 UTC
+
+Project — Count the Backers
+
+Prize track — Flap
+
+Codebase URL — https://github.com/openai-lover/count-the-backers
+
+App website URL — https://count-the-backers-kyuminkim.vercel.app/
+
+URL of your X post introducing the product — https://x.com/bakincoin/status/2136419965679153447
+
+Video pitch URL — https://count-the-backers-kyuminkim.vercel.app/pitch.mp4
+
+Custom Track — Flap
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Fourteen public Portal previews matched the boundary checks. The three launches remain fork exercises. [Testnet evidence](../evidence/testnet/README.md).
+
+## Supporting project description
+
 **Track** — Flap
 
 **Tagline** — Twenty wallets. One endorsement changes the launch.
@@ -38,4 +62,4 @@ KYUMIN KIM, solo. Original contributions include the fixed club policy, endorsem
 
 [Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Source](https://github.com/openai-lover/count-the-backers) · [Verification](https://github.com/openai-lover/count-the-backers/blob/main/submission/requirements.md)
 
-English copy prepared for review. Check the authenticated form before submitting. OpenAI tools assisted with development and media. No final event registration or acceptance is asserted.
+OpenAI tools assisted with implementation and media.

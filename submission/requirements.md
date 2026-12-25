@@ -1,3 +1,15 @@
+# Account check · BLOCKED
+
+2026-12-25 UTC · [Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136419965679153447) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Fourteen public Portal previews matched the boundary checks. The three launches remain fork exercises. [Testnet evidence](../evidence/testnet/README.md).
+
+[Form fields](form.en.md) · [Link record](links.json). The introductory post was verified in the publishing account. Anonymous access to X can vary. No live payment or public chain write.
+
+## Earlier event and technical review
+
 # Public event checks
 
 Read on 2026-12-25 at 10:20 UTC. This record covers published rules only. Account status, dashboard notices, required form fields beyond public instructions and any actual receipts require separate confirmation.
@@ -20,7 +32,7 @@ The [Flap Pool Launch guide](https://docs.flap.sh/en/flap/v2/developers/pool-lau
 | Privacy and limits | [Design and limitations](../README.md) and [internal review](../review/decisions.md). Human comprehension and an independent audit remain open. |
 | English video | [Media checks](../media/qc.json) show a decoded 135-second local MP4. Confirm public playback through the video field in [links](links.json). |
 | X introduction | [English copy](x.en.md). A published original URL is required in [links](links.json). |
-| Final acceptance | [English copy](form.en.md) is prepared. Final form order, length limits and any dashboard requirements must be checked on the account. No submission receipt is asserted here. |
+| Final acceptance | [English copy](form.en.md) is prepared. See the current form record above. |
 
 Separate the event application, project page, X publication and final track acceptance. Retain private confirmations outside the repository.
 
@@ -28,4 +40,4 @@ Separate the event application, project page, X publication and final track acce
 
 [Source](https://github.com/openai-lover/count-the-backers) · [Demo](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Recorded checks](../deployments/release.json)
 
-Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. The X introduction, account-specific eligibility, linked project and final event confirmation are outstanding.
+Two signed-out Chrome viewports completed the replay, evidence, fault and restart checks. The public MP4 matched the local SHA-256 digest and reached the end in accelerated muted playback. The app and media show limited demonstrations. See the dated submission record above for the current status.

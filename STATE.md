@@ -1,10 +1,17 @@
-# BLOCKED · Demo published
+# BLOCKED · Count the Backers
 
-Latest verified public revision [873d04a28c](https://github.com/openai-lover/count-the-backers/commit/873d04a28c0d6f9af6809d7858f26d28f2544cd3) · [App](https://count-the-backers-kyuminkim.vercel.app/) · [Video](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Public checks](deployments/release.json)
+2026-12-25 UTC · Flap · KYUMIN KIM
 
-The signed-out demo and video checks passed on 2026-12-25 UTC. No confirmed X post, event registration, team selection or final submission receipt. Deadline in the published schedule is 2027-01-15 23:59 UTC. Check [requirements](submission/requirements.md) and [link status](submission/links.json) before any external action. Preserve any existing entry.
+[Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/bakincoin/status/2136419965679153447) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+
+HackQuest registration was visible. Creating this independent project returned “Failed to create project”. No event submission was confirmed. The cause and reset schedule are unknown. Check the dashboard before retrying.
+
+Fourteen public Portal previews matched the boundary checks. The three launches remain fork exercises. [Testnet evidence](../evidence/testnet/README.md).
+
+See [form fields](submission/form.en.md), [actual links](submission/links.json), [event requirements](submission/requirements.md) and [published app checks](deployments/release.json). No public chain write or real payment. The announced deadline is 2027-01-15 23:59 UTC.
 
 ## Earlier development notes
+
 
 2026-12-25 10:44 UTC · 21 days 13 hours until the published cutoff.
 

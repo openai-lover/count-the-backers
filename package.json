@@ -25,12 +25,13 @@
     "dev": "vite",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "lint": "forge fmt --check contracts tests",
-    "test": "node --import tsx --test tests/*.test.ts && forge build --skip test",
+    "lint": "node scripts/run-forge.mjs fmt --check contracts tests",
+    "test": "node --import tsx --test tests/*.test.ts && node scripts/run-forge.mjs build --skip test",
     "probe": "node scripts/probe.mjs",
     "verify:case": "node --import tsx scripts/verify.ts",
-    "fork": "forge test --fork-url \"${BSC_TESTNET_RPC_URL:-https://bsc-testnet-rpc.publicnode.com}\" --fork-block-number \"${FORK_BLOCK:-150518514}\" -vv",
-    "verify:fork": "node scripts/verify-fork.mjs"
+    "fork": "node scripts/run-forge.mjs test --fork-url \"${BSC_TESTNET_RPC_URL:-https://bsc-testnet-rpc.publicnode.com}\" --fork-block-number \"${FORK_BLOCK:-150518514}\" -vv",
+    "verify:fork": "node scripts/verify-fork.mjs",
+    "verify:testnet": "node evidence/testnet/verify-record.mjs ."
   },
   "engines": {
     "node": ">=22.12"

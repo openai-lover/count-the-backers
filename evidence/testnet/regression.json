@@ -1,0 +1,50 @@
+{
+  "recordedAt": "2026-12-25T11:18:01.098759+00:00",
+  "scope": "Clean install under Node 25.9.0 on macOS arm64. Extracted test summaries. All contract state changes occur inside the local fork.",
+  "commands": [
+    "npm ci --no-audit --no-fund",
+    "npm run lint",
+    "npm run typecheck",
+    "npm test",
+    "npm run verify:case",
+    "npm run verify:testnet",
+    "npm run build",
+    "npm run verify:fork"
+  ],
+  "resultLines": [
+    "✔ 144,024 synthetic states independently compared with ceiling division (50.099084ms)",
+    "✔ every public example and one minimum unit on either side (0.104916ms)",
+    "✔ scope, commitment root, message, verified proof, funded wallet, nullifier and wallet reuse (0.093708ms)",
+    "✔ public testnet record agrees with the pinned fixture and recorded contract identities (71.65925ms)",
+    "✔ offline testnet checker rejects contradictory records and marks missing files inconclusive (688.634791ms)",
+    "✔ Forge runner propagates a native command failure (134.7415ms)",
+    "✔ CLI rejects misattribution, modified data and unsupported chain, holds incomplete evidence (2113.251084ms)",
+    "ℹ tests 7",
+    "ℹ suites 0",
+    "ℹ pass 7",
+    "ℹ fail 0",
+    "ℹ cancelled 0",
+    "ℹ skipped 0",
+    "ℹ todo 0",
+    "ℹ duration_ms 2279.929709",
+    "verified — stored evidence consistency only. 14 Portal previews matched. Three addresses were absent from the public launcher registry.",
+    "cc2441d4d8620510c7f201c0d53694236358db6569059a3030f4cdec030afb51  dist/index.html",
+    "[PASS] test_threeRounds() (gas: 137289941)",
+    "Ran 1 test suite in 491.15ms (407.00ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)",
+    "verified — pinned local EVM execution only. Public transactions inconclusive.",
+    "CHECK COMPLETE"
+  ],
+  "repeatRpc": {
+    "finishedAt": "2026-12-25T11:17:32.977Z",
+    "blockNumber": 150524566,
+    "blockHash": "0xc2dabc64cf1edc5a27afacf3232cd5b1d4bf805c3b53c4769035202e9ca7887b",
+    "queries": 32,
+    "observationsMatchedExcludingTimes": 29
+  },
+  "scriptSha256": {
+    "evidence/testnet/verify-record.mjs": "ff2880be4d1ecd1af14df2e2b1458641348ade4db489d2f94baa9ab79127e283",
+    "evidence/testnet/read-only.mjs": "b872044388bb5c70fc7f73e8ce76bee5d5cf4e90b012e8357544d1a9df876045",
+    "scripts/run-forge.mjs": "3ee2162997a017f5890a32cf2aca4ca7e5d007e79216c8139fccd9ffadae39b1",
+    "tests/public-rpc.test.ts": "0dbb3ec92d2297d7f777af7f7917cf68b675628140fc08110994241e979e98bd"
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "project": "count-the-backers",
+  "startedAt": "2026-12-25T11:08:43.727Z",
+  "node": "v25.9.0",
+  "viem": "2.58.15",
+  "status": "verified in the stated read-only scope",
+  "scriptSha256": "b872044388bb5c70fc7f73e8ce76bee5d5cf4e90b012e8357544d1a9df876045",
+  "chainId": 97,
+  "rpc": "https://bsc-testnet-rpc.publicnode.com",
+  "rpcCount": 32,
+  "measurements": [
+    {
+      "name": "Pool Launch Portal bytecode",
+      "result": "0xf5a9ead14a31547414737df131df22891bd5f2ddd144196d8c99b6c2c5cb8a73",
+      "ms": 58.7
+    },
+    {
+      "name": "Pool Launch Portal EIP-1967 implementation",
+      "result": "0x1918b818Cb7B175B23E643660dA77ca827b74d14",
+      "ms": 62.4
+    },
+    {
+      "name": "Pool Launch Portal implementation bytecode",
+      "result": "0x0daea055c1425bf1cc579ad62fcb8520463a6aff73163f5322916d4f544cbbe9",
+      "ms": 71.4
+    },
+    {
+      "name": "Portal version",
+      "result": "v1.3.0",
+      "ms": 49.4
+    },
+    {
+      "name": "Creation gate flags",
+      "result": "0",
+      "ms": 44.9
+    },
+    {
+      "name": "Native salt lock fee",
+      "result": "5000000000000000",
+      "ms": 44.8
+    },
+    {
+      "name": "Native quote",
+      "result": [
+        true,
+        "600000000000000000000"
+      ],
+      "ms": 49.8
+    },
+    {
+      "name": "Local-only factory bytecode",
+      "result": null,
+      "ms": 42.1
+    },
+    {
+      "name": "Local factory enabled and multiplier",
+      "result": [
+        false,
+        10000
+      ],
+      "ms": 54.8
+    },
+    {
+      "name": "Local-only launcher A bytecode",
+      "result": null,
+      "ms": 48
+    },
+    {
+      "name": "Public launcher registry A",
+      "result": [
+        "0x0000000000000000000000000000000000000000"
+      ],
+      "ms": 44.6
+    },
+    {
+      "name": "Local-only launcher B bytecode",
+      "result": null,
+      "ms": 50.6
+    },
+    {
+      "name": "Public launcher registry B",
+      "result": [
+        "0x0000000000000000000000000000000000000000"
+      ],
+      "ms": 45.3
+    },
+    {
+      "name": "Local-only launcher C bytecode",
+      "result": null,
+      "ms": 39.6
+    },
+    {
+      "name": "Public launcher registry C",
+      "result": [
+        "0x0000000000000000000000000000000000000000"
+      ],
+      "ms": 46.1
+    },
+    {
+      "name": "20 equal deposits · 50% pool · 3333333333333333320 wei",
+      "result": [
+        false,
+        "3000000000000000000000",
+        "1999999999999999992000",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "ms": 44.1
+    },
+    {
+      "name": "creation minimum -1 wei · 50% pool · 2499999999999999999 wei",
+      "result": [
+        false,
+        "3000000000000000000000",
+        "1499999999999999999400",
+        10000,
+        false,
+        "1500000000000000000000"
+      ],
+      "ms": 44.7
+    },
+    {
+      "name": "creation minimum 0 wei · 50% pool · 2500000000000000000 wei",
+      "result": [
+        false,
+        "3000000000000000000000",
+        "1500000000000000000000",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "ms": 47.7
+    },
+    {
+      "name": "creation minimum +1 wei · 50% pool · 2500000000000000001 wei",
+      "result": [
+        false,
+        "3000000000000000000000",
+        "1500000000000000000600",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "ms": 46.9
+    },
+    {
+      "name": "graduation minimum -1 wei · 50% pool · 4999999999999999999 wei",
+      "result": [
+        false,
+        "3000000000000000000000",
+        "2999999999999999999400",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "ms": 43.3
+    },
+    {
+      "name": "graduation minimum 0 wei · 50% pool · 5000000000000000000 wei",
+      "result": [
+        true,
+        "3000000000000000000000",
+        "3000000000000000000000",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "ms": 41.7
+    },
+    {
+      "name": "graduation minimum +1 wei · 50% pool · 5000000000000000001 wei",
+      "result": [
+        true,
+        "3000000000000000000000",
+        "3000000000000000000600",
+        10000,
+        true,
+        "1500000000000000000000"
+      ],
+      "ms": 46
+    },
+    {
+      "name": "20 equal deposits · 25% pool · 3333333333333333320 wei",
+      "result": [
+        false,
+        "6000000000000000000000",
+        "1999999999999999992000",
+        10000,
+        false,
+        "3000000000000000000000"
+      ],
+      "ms": 45.1
+    },
+    {
+      "name": "creation minimum -1 wei · 25% pool · 4999999999999999999 wei",
+      "result": [
+        false,
+        "6000000000000000000000",
+        "2999999999999999999400",
+        10000,
+        false,
+        "3000000000000000000000"
+      ],
+      "ms": 44.8
+    },
+    {
+      "name": "creation minimum 0 wei · 25% pool · 5000000000000000000 wei",
+      "result": [
+        false,
+        "6000000000000000000000",
+        "3000000000000000000000",
+        10000,
+        true,
+        "3000000000000000000000"
+      ],
+      "ms": 53.8
+    },
+    {
+      "name": "creation minimum +1 wei · 25% pool · 5000000000000000001 wei",
+      "result": [
+        false,
+        "6000000000000000000000",
+        "3000000000000000000600",
+        10000,
+        true,
+        "3000000000000000000000"
+      ],
+      "ms": 45
+    },
+    {
+      "name": "graduation minimum -1 wei · 25% pool · 9999999999999999999 wei",
+      "result": [
+        false,
+        "6000000000000000000000",
+        "5999999999999999999400",
+        10000,
+        true,
+        "3000000000000000000000"
+      ],
+      "ms": 39.2
+    },
+    {
+      "name": "graduation minimum 0 wei · 25% pool · 10000000000000000000 wei",
+      "result": [
+        true,
+        "6000000000000000000000",
+        "6000000000000000000000",
+        10000,
+        true,
+        "3000000000000000000000"
+      ],
+      "ms": 42.7
+    },
+    {
+      "name": "graduation minimum +1 wei · 25% pool · 10000000000000000001 wei",
+      "result": [
+        true,
+        "6000000000000000000000",
+        "6000000000000000000600",
+        10000,
+        true,
+        "3000000000000000000000"
+      ],
+      "ms": 43.3
+    }
+  ],
+  "limitations": [
+    "Unsigned public RPC queries. The node may observe public fixture inputs and connection metadata.",
+    "No deployment, persistent writes, signed transactions, ownership proof, or fees. An eth_call response is a simulation at a specified block.",
+    "The general preview does not know a future launcher or prove factory access. No public token, DEX pool or claim was created.",
+    "Boundary rows use hypothetical deposit amounts. They demonstrate the current Portal lens at this quote. The factory and three launchers remain local."
+  ],
+  "blockNumber": 150524566,
+  "blockHash": "0xc2dabc64cf1edc5a27afacf3232cd5b1d4bf805c3b53c4769035202e9ca7887b",
+  "blockTimestamp": "2026-12-25T11:08:43.000Z",
+  "referenceBlock": "150518514",
+  "scope": "BSC testnet Pool Launch Portal quote and boundaries, registered-launcher lookup, reference comparison",
+  "portal": "0x000042108465206185A077Edc3F3fd2b49060000",
+  "portalVersion": "v1.3.0",
+  "creationPaused": false,
+  "saltLockFeeWei": "5000000000000000",
+  "nativeUsdWad": "600000000000000000000",
+  "localFactoryFlags": [
+    false,
+    10000
+  ],
+  "perDepositorWei": "166666666666666666",
+  "roundWei": "3333333333333333320",
+  "threeRoundsPrincipalPlusLocksWei": "10014999999999999960",
+  "tests": [
+    {
+      "label": "20 equal deposits",
+      "sharePercent": 50,
+      "inputWei": "3333333333333333320",
+      "actualUsdWad": "1999999999999999992000",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "creation minimum -1 wei",
+      "sharePercent": 50,
+      "inputWei": "2499999999999999999",
+      "actualUsdWad": "1499999999999999999400",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": false,
+      "graduated": false
+    },
+    {
+      "label": "creation minimum 0 wei",
+      "sharePercent": 50,
+      "inputWei": "2500000000000000000",
+      "actualUsdWad": "1500000000000000000000",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "creation minimum +1 wei",
+      "sharePercent": 50,
+      "inputWei": "2500000000000000001",
+      "actualUsdWad": "1500000000000000000600",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "graduation minimum -1 wei",
+      "sharePercent": 50,
+      "inputWei": "4999999999999999999",
+      "actualUsdWad": "2999999999999999999400",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "graduation minimum 0 wei",
+      "sharePercent": 50,
+      "inputWei": "5000000000000000000",
+      "actualUsdWad": "3000000000000000000000",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": true
+    },
+    {
+      "label": "graduation minimum +1 wei",
+      "sharePercent": 50,
+      "inputWei": "5000000000000000001",
+      "actualUsdWad": "3000000000000000000600",
+      "graduateFloor": "3000000000000000000000",
+      "createFloor": "1500000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": true
+    },
+    {
+      "label": "20 equal deposits",
+      "sharePercent": 25,
+      "inputWei": "3333333333333333320",
+      "actualUsdWad": "1999999999999999992000",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": false,
+      "graduated": false
+    },
+    {
+      "label": "creation minimum -1 wei",
+      "sharePercent": 25,
+      "inputWei": "4999999999999999999",
+      "actualUsdWad": "2999999999999999999400",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": false,
+      "graduated": false
+    },
+    {
+      "label": "creation minimum 0 wei",
+      "sharePercent": 25,
+      "inputWei": "5000000000000000000",
+      "actualUsdWad": "3000000000000000000000",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "creation minimum +1 wei",
+      "sharePercent": 25,
+      "inputWei": "5000000000000000001",
+      "actualUsdWad": "3000000000000000000600",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "graduation minimum -1 wei",
+      "sharePercent": 25,
+      "inputWei": "9999999999999999999",
+      "actualUsdWad": "5999999999999999999400",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": false
+    },
+    {
+      "label": "graduation minimum 0 wei",
+      "sharePercent": 25,
+      "inputWei": "10000000000000000000",
+      "actualUsdWad": "6000000000000000000000",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": true
+    },
+    {
+      "label": "graduation minimum +1 wei",
+      "sharePercent": 25,
+      "inputWei": "10000000000000000001",
+      "actualUsdWad": "6000000000000000000600",
+      "graduateFloor": "6000000000000000000000",
+      "createFloor": "3000000000000000000000",
+      "multiplierBps": 10000,
+      "canCreate": true,
+      "graduated": true
+    }
+  ],
+  "boundariesChecked": 12,
+  "frozenBlockRechecked": true,
+  "finishedAt": "2026-12-25T11:08:45.375Z"
+}

@@ -12,6 +12,12 @@
 
 The public site is a 22-second replay with no wallet prompts. It shows recorded contract execution on a **local fork of BSC testnet** with synthetic balances and membership. The project has created no public token or pool. No money is collected.
 
+## What the public testnet verified
+
+At [block 150524566](https://testnet.bscscan.com/block/150524566), **14 of 14 Flap Portal previews** matched the integer model. They included the two equal-funding plans and 12 checks at and within one wei of the creation and graduation thresholds. The Portal registry returned no public factory for any of the three local launcher addresses. Pool creation and refunds took place only on the separate fork.
+
+[Testnet methods and limits](evidence/testnet/README.md) · [Raw RPC observations](evidence/testnet/observed.json) · [Offline checks](tests/public-rpc.test.ts)
+
 ## A club's first shared edition
 
 An artist club wants evidence that enough different members actually back a release. An account tally gives one member with two wallets a second voice. Publishing the club roster next to payment addresses would expose private affiliations. A Semaphore proof establishes membership without naming the enrolled commitment. The launcher accepts a credential and wallet once each, then calls Flap to create and fund the pool under the agreed terms. All funders retain a claim regardless of their endorsement.
@@ -34,6 +40,7 @@ npm run typecheck
 npm run lint
 npm test
 npm run verify:case
+npm run verify:testnet
 npm run build
 npm run preview -- --host 127.0.0.1
 ```
