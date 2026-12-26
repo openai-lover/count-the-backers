@@ -1,13 +1,13 @@
 {
-  "previousRevision": "c103c7f0ae30e648af9d9a1ffbe4b7819f8ed3f9",
+  "previousRevision": "b5cfab7a5f6e092b3f98f2157cf0ac143f927e87",
   "scope": "The site archive is a static production build. Deployment status is checked separately. Prior release records describe the preceding cut.",
-  "tests": 10,
+  "tests": 13,
   "version": "2026-12-26",
   "sourceFiles": {
-    "deployments/web.tar.gz": "1fd189d0cf482f643b914ff33f90f611b72313fafd18c0a0f0d6e4c806083205",
-    "media/pitch.mp4": "dc8fba3cf1e5eda6ee4f6ba4ad3fd4c5b8781aa7ecf95c9faddbb484de2ec56e",
-    "media/captions.en.srt": "e4b9a879bfd581e814d6269d01679fdee93774f75964c85185d6309910a4a56a",
-    "media/thumbnail.png": "0e61c19f990b1bf7013bcd552acf6ee338c4e4968338e8b010ca4756b15f389f"
+    "deployments/web.tar.gz": "5a8f7082b8d2950fbda91902a995ac40743c64f08b78855dc3b563d7958cc44d",
+    "media/pitch.mp4": "74090f56abdbfca25c7f2d08313698f52975f7f7cf96dec070837e0d738612d3",
+    "media/captions.en.srt": "b5540b9157e37bed56a9755aa614fe01739d49c34d237595792a730997fe4b19",
+    "media/thumbnail.png": "eb8d93968395f08d1525ae1fb5f47c1bcabea0842e5eda2f0e61900d4295e9e4"
   },
   "assets": {
     "archivo-license.txt": "c3c8402eec0e31dc9a76851235b1c02a0bb821488b2db8e35bcc2ab60ca8fc2b",
@@ -18,19 +18,23 @@
     "assets/archivo-latin-600-normal-DwYieO8P.woff": "d8536b902812ad5fd85a6da4a11d88057415ed98f6b27b600a3f6497d6340df6",
     "assets/archivo-narrow-latin-700-normal-DtADLsoy.woff2": "062eae97e718b8a39ff5861d08046755eaf4c6f27f9a0fe861116d9d1305d6bf",
     "assets/archivo-narrow-latin-700-normal-DxmyBkwC.woff": "41d185818de0c98750d65149b4468c34f77ba99692812c31bae7109b08669413",
-    "assets/ballots-_WhGQvke.js": "feb8f2805862e5d23f5fee052cd7692df7aaa93f7ab27b0681c3c06c1ea0a4e6",
+    "assets/ballots-DAiMOejF.js": "87800c4f186b3133d2c6ac59931848bfd127825ff201db340b4396ccef709f31",
     "assets/encodeAbiParameters-DXcA1baU.js": "ee5c079ebb41f6d23ea9dbb7e354627044e7d527811b4cee09a1756491ec29be",
-    "assets/index-Bq1htriQ.js": "49dc4dcdce118d77a9e74b4239773574b474538fd84fc7298031a12d95ac7c02",
-    "assets/index-DzgglD7k.css": "c5bcb1e1737c316e7fc19825618e9b7359a0da494ec556fa03118f839fd91423",
-    "assets/portal-DyeDgrUR.js": "e4d3ae3d63300c2f6268f2e7bc792d9aeeef81694663093a7f66baee4f8b52ff",
-    "index.html": "a52708eb065374fb181a0b9ad8af2824302647b917acd1800e6b81baba5555b8"
+    "assets/fresh-DIQNoZxk.js": "939ec013dc19f97c359225f78ca7682128d338793824ba923f34ca416be12057",
+    "assets/getContractAddress-BIuclkn7.js": "c2c7ad314e6966cf8df8c6c7eb9e704d00c6fe62de71426278fb1aab3346bf77",
+    "assets/index-B-PBZDwH.css": "2022f2c708cb4160f28a2678bdaeb380132358c71f41218bd0c044d2652937e3",
+    "assets/index-CzKk5G9d.js": "47dfa27da031cf9415a24036c62d0b886111219392ab75b9b83b1fd2070414c7",
+    "assets/portal-DMesg4MX.js": "c7bbb07856dc2f528fb3ddb4a343b3b07588d7f26cf0ed467456dc75b3ff5ef7",
+    "index.html": "235e81d6c6a7f4378777920dd5843b3f91fc3c59b7469a37099c59858710199f",
+    "semaphore-5.wasm": "74ee373fc66bf81ca89de52602b555f16ef0e54c0e36e5b69c6e109d146acfb5",
+    "semaphore-5.zkey": "a1431c24dc49e98d07d48e7bdacc002875bcb02a799d9156c6aa6bcbe0838926"
   },
   "duration": 135,
   "verification": {
-    "start": 38.8,
+    "start": 38.75,
     "end": 57,
-    "measuredClickMs": 876,
-    "text": "Live Portal read · BSC 97 · Block 150670094\n\nRound A\n15 approvals\n\n50% of supply in the pool\n\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\nRound C\n15 approvals\n\n25% of supply in the pool\n\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\n48 proofs verified in this browser. B repeats a credential and stops at 14. A and C both clear the vote. Flap decides the floor.\n\nSynthetic club and deposits. General Portal preview at the quoted price. No public launch, trade or wallet signature.",
+    "measuredClickMs": 2982,
+    "text": "Live Portal read · BSC 97 · Block 150698128\n\nValid members\n14\nSame member, new wallet\n14\nRepeat blocked\nNew member\n15\nVote counted\n\n16 fresh proofs · 2.5 s · New group …8597614\n\n50% pool\n15 approvals\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\n25% pool\n15 approvals\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\nSame votes, same deposits. Flap sets the floor.\n\nSynthetic members. Two Portal previews before launch. No sale. Separate replay · 48 proofs verified in this browser (15 / 14 / 15 votes).",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   }

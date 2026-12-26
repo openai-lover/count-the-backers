@@ -2,7 +2,7 @@
 
 ## Judge walkthrough · 26 December 2026
 
-Verify with public RPC checks 48 recorded Semaphore proofs in the browser and reads Flap Portal previews. A and C both have 15 votes, but only A meets the creation floor. In a separate BSC testnet fork experiment, fresh browser proofs led to 20 claims and 40 refunds. Members and balances are synthetic. No public sale.
+Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
 
 [Open the interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the new pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
 

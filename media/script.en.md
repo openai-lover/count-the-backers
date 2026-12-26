@@ -14,11 +14,13 @@
 
 00:00:33  C commits one quarter. Its floor doubles to three thousand.
 
-00:00:39  Now check the Flap Portal directly on BNB testnet.
+00:00:39  This browser creates sixteen fresh membership proofs.
 
-00:00:45  The browser also verifies forty-eight proofs from our test members.
+00:00:43  A second wallet repeats one member. Still fourteen votes.
 
-00:00:51  Same backing, different liquidity floors. Only A can launch.
+00:00:48  A new member brings us to fifteen.
+
+00:00:52  Flap checks both floors. Only A can launch.
 
 00:00:57  We tested all three launchers on a pinned BNB testnet fork.
 

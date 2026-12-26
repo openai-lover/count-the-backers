@@ -18,7 +18,7 @@ const floor=(w:string)=>Number(BigInt(w)/WAD).toLocaleString('en-US')
 const at=(s:string)=>document.querySelector<HTMLElement>(s)!
 document.title='Count the Backers · Club editions'
 at('main').innerHTML=`
-<header><div class="logo"><svg width="44" height="35" viewBox="0 0 44 35" aria-hidden="true"><g fill="currentColor"><path d="M0 12h4v23H0zm7-8h4v31H7zm7 4h4v27h-4zm7-8h4v35h-4zm7 11h4v24h-4z"/><path d="m33 20 4 4 5-8 2 2-7 12-6-7z"/></g></svg>Count the Backers</div><span>Creators’ club &nbsp; / &nbsp; Edition 01</span><button data-verify-now title="Reads public BSC testnet data via PublicNode. No wallet or transaction.">Verify with public RPC</button><button data-evidence>Inspect evidence</button></header>
+<header><div class="logo"><svg width="44" height="35" viewBox="0 0 44 35" aria-hidden="true"><g fill="currentColor"><path d="M0 12h4v23H0zm7-8h4v31H7zm7 4h4v27h-4zm7-8h4v35h-4zm7 11h4v24h-4z"/><path d="m33 20 4 4 5-8 2 2-7 12-6-7z"/></g></svg>Count the Backers</div><span>Creators’ club &nbsp; / &nbsp; Edition 01</span><button data-verify-now title="Reads public BSC testnet data via PublicNode. No wallet or transaction.">Prove &amp; check Flap</button><button data-evidence>Inspect evidence</button></header>
 <div class="headline"><h1>Twenty wallets funded each round.<br>Which one can launch?</h1><div class="amount"><strong>2,000</strong><div>units per round <br>20 × 100 each</div></div></div>
 <div class="origin"><b>Illustration</b><span>Deposits stay fixed. Each round needs 15 distinct credentials.</span></div>
 <section id="results" aria-live="polite"></section>
@@ -32,7 +32,7 @@ const evidence=`<section id="source"><h2 id="modal">Pinned fork evidence</h2><p>
 <div class="line"><b>A · Pool on fork</b><code>${pool}</code></div><div class="line"><b>A · Token</b><code>${token}</code></div>
 <div class="line"><b>LP at 0x…dead</b><code>${burned} base units</code></div>
 <p>Pool allocation 500,000, reserve 500,000. All 20 A claims and all 40 B and C refunds were checked locally. No public transaction IDs.</p>
-<details><summary>Reproduction and raw logs</summary><p>Run <code>npm run verify:case</code> for proof checks and <code>npm run fork</code> with an archive RPC to repeat the launch.</p><pre>${logs}</pre></details></section><section id="fresh" hidden><h2 id="fresh-title">Flap creation floors</h2><p id="checking" role="status"></p><div data-verify-result aria-live="polite"></div></section>`
+<details><summary>Reproduction and raw logs</summary><p>Run <code>npm run verify:case</code> for proof checks and <code>npm run fork</code> with an archive RPC to repeat the launch.</p><pre>${logs}</pre></details></section><section id="fresh" hidden><h2 id="fresh-title">One member, one vote</h2><p id="checking" role="status"></p><div data-verify-result aria-live="polite"></div></section>`
 function ticket(a:boolean,n:number){
  const ready=n>=2,closed=n>=3,ok=ready&&a,origin=closed&&available
  const total=ready?votes[a?0:1]??14:14
@@ -66,24 +66,30 @@ button.onclick=async()=>{
  if(at('[data-run]').textContent==='Pause')at('[data-run]').click()
  panel(true)
  const result=at('[data-verify-result]'),status=at('#checking')
- result.replaceChildren()
+ result.replaceChildren();delete result.dataset.state
  button.disabled=true
  status.textContent='Checking the Flap Portal on BSC testnet via PublicNode…'
  modal.showModal()
  try{
-  const [{verifyBallots},{liveOrArchive}]=await Promise.all([import('./ballots.ts'),import('./portal.ts')])
-  const [votes,read]=await Promise.all([verifyBallots(undefined,n=>{
-   if(n%8===0)status.textContent=n+' of 48 saved Semaphore proofs checked. Reading Flap floors…'
-  }),liveOrArchive()])
+  const [{verifyBallots},{liveOrArchive},{circuit,freshBallot,compareFloors}]=await Promise.all([
+   import('./ballots.ts'),import('./portal.ts'),import('./fresh.ts')])
+  const [votes,read,fresh]=await Promise.all([verifyBallots(),liveOrArchive(),
+    circuit().then(files=>freshBallot(files,n=>{
+      status.textContent='Generating and verifying new Semaphore proofs · '+n+' / 16'
+    }))])
   const amount=(wad:bigint)=>'$'+(Number(wad)/1e18).toLocaleString('en-US',{maximumFractionDigits:2})
-  const [a,b,c]=votes.approvals
+  const quotes=compareFloors(read.rows,fresh.afterRetry,fresh.afterNew)
   const lineage=read.live?'Live Portal read':'Live read incomplete · Saved Portal result'
   result.innerHTML=`<p class="lineage">${lineage} · BSC 97 · <a target="_blank" rel="noreferrer" href="https://testnet.bscscan.com/block/${read.height}">Block ${read.height}</a></p>
-  <div class="pair quote">${read.rows.map((r,i)=>`<article class="${r.create?'':'rust'}"><div class="who"><h3>Round ${i?'C':'A'}</h3><b>${i?c:a} approvals</b></div><p>${r.share}% of supply in the pool</p><strong>${amount(r.floor)}</strong> creation floor
+  <div class="ballot"><div><span>Valid members</span><b>${fresh.before}</b></div><div><span>Same member, new wallet</span><b>${fresh.afterRetry}</b><em>Repeat blocked</em></div><div><span>New member</span><b>${fresh.afterNew}</b><em>Vote counted</em></div></div>
+  <p class="tally"><b>${fresh.attempts} fresh proofs</b> · ${(fresh.ms/1000).toFixed(1)} s · New group …${fresh.root.slice(-7)}</p>
+  <div class="pair quote">${quotes.map(r=>`<article class="${r.create?'':'rust'}"><div class="who"><h3>${r.share}% pool</h3><b>${fresh.afterNew} approvals</b></div><strong>${amount(r.floor)}</strong> creation floor
   <div class="answer"><span>≈ ${amount(r.raised)} raised</span><b>${r.create?'Floor met':'Below floor'}</b></div></article>`).join('')}</div>
-  <p class="verdict"><b>${votes.checked} proofs verified in this browser.</b> B repeats a credential and stops at ${b}. A and C both clear the vote. Flap decides the floor.</p>
-  <p class="scope">Synthetic club and deposits. General Portal preview at the quoted price. No public launch, trade or wallet signature.</p>`
+  <p class="verdict">Same votes, same deposits. <b>Flap sets the floor.</b></p>
+  <p class="scope">Synthetic members. Two Portal previews before launch. No sale. Separate replay · ${votes.checked} proofs verified in this browser (${votes.approvals.join(' / ')} votes).</p>`
+  result.dataset.state=read.live?'measured':'archive'
  }catch{
+  result.dataset.state='inconclusive'
   result.textContent='Check incomplete. Evidence or a Portal response did not verify. No launch decision.'
  }finally{status.textContent='';button.disabled=false}
 }

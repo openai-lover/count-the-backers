@@ -1,5 +1,9 @@
 # Account check · SUBMITTED
 
+## Current browser check
+
+Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
+
 2026-12-25 UTC · [Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136670850485244117) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 HackQuest confirmed [Count the Backers](https://www.hackquest.io/ko/projects/Count-the-Backers) in the Flap track of BNB Privacy Hackathon on 25 December 2026 at 16:04 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.

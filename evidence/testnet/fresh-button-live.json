@@ -1,0 +1,30 @@
+{
+  "slug": "count-the-backers",
+  "recordedAt": "2026-12-26T08:51:32.688Z",
+  "browser": "159.0.8154.113",
+  "indexHash": "235e81d6c6a7f4378777920dd5843b3f91fc3c59b7469a37099c59858710199f",
+  "scope": "Isolated loopback production build. Read-only public Portal RPC enabled. No wallets or public transactions.",
+  "errors": 0,
+  "views": [
+    {
+      "width": 1440,
+      "result": "Live Portal read · BSC 97 · Block 150697978\n\nValid members\n14\nSame member, new wallet\n14\nRepeat blocked\nNew member\n15\nVote counted\n\n16 fresh proofs · 2.6 s · New group …8937787\n\n50% pool\n15 approvals\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\n25% pool\n15 approvals\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\nSame votes, same deposits. Flap sets the floor.\n\nSynthetic members. Two Portal previews before launch. No sale. Separate replay · 48 proofs verified in this browser (15 / 14 / 15 votes).",
+      "elapsedMs": 2837,
+      "rpcCalls": 6,
+      "bodyWidth": 1440,
+      "dialogViewport": 816,
+      "dialogWidth": 816,
+      "replayButtons": "clicked"
+    },
+    {
+      "width": 360,
+      "result": "Live Portal read · BSC 97 · Block 150697985\n\nValid members\n14\nSame member, new wallet\n14\nRepeat blocked\nNew member\n15\nVote counted\n\n16 fresh proofs · 2.5 s · New group …3280990\n\n50% pool\n15 approvals\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\n25% pool\n15 approvals\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\nSame votes, same deposits. Flap sets the floor.\n\nSynthetic members. Two Portal previews before launch. No sale. Separate replay · 48 proofs verified in this browser (15 / 14 / 15 votes).",
+      "elapsedMs": 2776,
+      "rpcCalls": 6,
+      "bodyWidth": 360,
+      "dialogViewport": 318,
+      "dialogWidth": 318,
+      "replayButtons": "clicked"
+    }
+  ]
+}

@@ -89,3 +89,15 @@ summary{padding:12px}
  .quote .answer{margin-top:10px}
  .lineage{clear:both;padding-top:8px;font-size:14px}
 }
+.ballot{display:grid;grid-template-columns:1fr 1.35fr 1fr;border-block:1px solid #c4c5b8;padding:10px 0}
+.ballot div{display:grid;text-align:center;align-content:start;justify-items:center;padding:2px 7px;font-size:14px}
+.ballot div+div{border-left:1px solid #c4c5b8}
+.ballot b{font:700 45px/1.04 'Archivo Narrow',sans-serif}.ballot em{font-size:14px;font-weight:600;font-style:normal}
+.ballot div:nth-child(2){color:var(--rust)}.ballot div:last-child{color:var(--teal)}
+#fresh .tally{font-size:14px;color:#455446;margin:10px 0}
+#fresh .quote article{padding:13px 18px}
+#fresh .quote strong{font-size:44px}
+#fresh .quote .answer{margin-top:9px}
+#fresh .verdict{margin:14px 0 5px}
+@media(max-width:590px){.ballot div,.ballot em{font-size:12px}.ballot div span{min-height:36px}.ballot b{font-size:33px}
+#fresh .quote article{padding:9px 10px}#fresh .quote strong{font-size:31px}#fresh .scope,#fresh .tally{font-size:12px}#fresh .quote .answer{margin-top:5px}}

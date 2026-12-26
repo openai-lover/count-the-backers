@@ -7,10 +7,10 @@
   "duration": 135,
   "sourceFrames": 271,
   "verification": {
-    "start": 38.8,
+    "start": 38.75,
     "end": 57,
-    "measuredClickMs": 876,
-    "text": "Live Portal read · BSC 97 · Block 150670094\n\nRound A\n15 approvals\n\n50% of supply in the pool\n\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\nRound C\n15 approvals\n\n25% of supply in the pool\n\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\n48 proofs verified in this browser. B repeats a credential and stops at 14. A and C both clear the vote. Flap decides the floor.\n\nSynthetic club and deposits. General Portal preview at the quoted price. No public launch, trade or wallet signature.",
+    "measuredClickMs": 2982,
+    "text": "Live Portal read · BSC 97 · Block 150698128\n\nValid members\n14\nSame member, new wallet\n14\nRepeat blocked\nNew member\n15\nVote counted\n\n16 fresh proofs · 2.5 s · New group …8597614\n\n50% pool\n15 approvals\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\n25% pool\n15 approvals\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\nSame votes, same deposits. Flap sets the floor.\n\nSynthetic members. Two Portal previews before launch. No sale. Separate replay · 48 proofs verified in this browser (15 / 14 / 15 votes).",
     "second": "",
     "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
   },

@@ -34,91 +34,95 @@ C commits one quarter. Its
 floor doubles to three thousand.
 
 8
-00:00:39,200 --> 00:00:44,500
-Now check the Flap Portal
-directly on BNB testnet.
+00:00:39,120 --> 00:00:43,350
+This browser creates sixteen
+fresh membership proofs.
 
 9
-00:00:45,000 --> 00:00:50,600
-The browser also verifies forty-eight
-proofs from our test members.
+00:00:43,620 --> 00:00:47,850
+A second wallet repeats one
+member. Still fourteen votes.
 
 10
-00:00:51,000 --> 00:00:56,500
-Same backing, different liquidity
-floors. Only A can launch.
+00:00:48,120 --> 00:00:52,350
+A new member brings us to fifteen.
 
 11
+00:00:52,620 --> 00:00:56,850
+Flap checks both floors.
+Only A can launch.
+
+12
 00:00:57,000 --> 00:01:02,000
 We tested all three launchers
 on a pinned BNB testnet fork.
 
-12
+13
 00:01:02,000 --> 00:01:07,000
 These members and balances are
 synthetic. No public sale took place.
 
-13
+14
 00:01:07,000 --> 00:01:12,000
 Flap checks the liquidity floor
 and creates the token and pool.
 
-14
+15
 00:01:12,000 --> 00:01:18,000
 Liquidity tokens go to the dead
 address in that same transaction.
 
-15
+16
 00:01:18,000 --> 00:01:23,000
 The launcher receives the other
 half for its twenty depositors.
 
-16
+17
 00:01:23,000 --> 00:01:28,000
 Each depositor claims one
 twentieth of the reserve in A.
 
-17
+18
 00:01:28,000 --> 00:01:34,000
 Every depositor in B gets their
 principal back exactly once.
 
-18
+19
 00:01:34,000 --> 00:01:39,000
 If the price is missing, this
 rehearsal holds the launch.
 
-19
+20
 00:01:39,000 --> 00:01:44,000
 Once time runs out, a stalled
 round can open refunds.
 
-20
+21
 00:01:44,000 --> 00:01:49,000
 Wallets, amounts and timing
 stay visible to an observer.
 
-21
+22
 00:01:49,000 --> 00:01:55,000
 The club still has to issue
 just one credential per member.
 
-22
+23
 00:01:55,000 --> 00:02:00,000
 The launcher counts approvals. Flap
 handles liquidity and issuance.
 
-23
+24
 00:02:00,000 --> 00:02:05,000
 These are separate rounds with
 terms fixed before funding.
 
-24
+25
 00:02:05,000 --> 00:02:10,000
 All three share one question. Can
 the club release this edition?
 
-25
+26
 00:02:10,000 --> 00:02:15,000
 Replay the final endorsement
 and inspect the fork evidence.

@@ -1,8 +1,12 @@
 # Count the Backers
 
+## Current browser check
+
+Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
+
 ## Judge walkthrough · 26 December 2026
 
-Verify with public RPC checks 48 recorded Semaphore proofs in the browser and reads Flap Portal previews. A and C both have 15 votes, but only A meets the creation floor. In a separate BSC testnet fork experiment, fresh browser proofs led to 20 claims and 40 refunds. Members and balances are synthetic. No public sale.
+**Prove & check Flap** generates 16 fresh Semaphore proofs in your browser. One member tries a second wallet and the count stays at 14. A new member makes 15. With the same deposits, only the 50% pool clears Flap’s creation floor. In a separate BSC testnet fork experiment, fresh browser proofs led to 20 claims and 40 refunds. Members and balances are synthetic. No public sale.
 
 [Open the interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the new pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
@@ -18,13 +22,23 @@ Verify with public RPC checks 48 recorded Semaphore proofs in the browser and re
 
 The default view is a 22-second replay with no wallet prompts. It shows recorded contract execution on a **local fork of BSC testnet** with synthetic balances and membership. The project has created no public token or pool. No money is collected.
 
-## Verify the votes and compare A with C
+## Try a new group in the browser
 
-Select **Verify with public RPC**. The browser checks all [48 saved Semaphore proofs](fixtures/proofs.json) locally, rebuilds the commitment tree and recomputes the launcher scope and funded-wallet message. Four valid proofs do not add votes. Each round includes a second credential for one wallet. B also has one member returning through a second wallet. The totals are 15, 14 and 15. Deposits and membership are synthetic.
+Select **Prove & check Flap** over HTTPS or localhost. [The browser](src/fresh.ts) creates 20 synthetic identities and a new group for a separate test launcher. The first 14 endorsements count. The fifteenth proof uses another simulated wallet and a different message, but the same member produces the same nullifier for this launch. That valid proof adds no vote. A new member supplies the sixteenth proof and raises the count to 15. All sixteen proofs are verified. The new group exists only in this page. No identity, proof or membership data goes to the RPC.
+
+The 14-vote outcome must be refundable under both plans. At 15, the browser checks both decisions against Flap’s returned creation floors. Without the Flap response, a vote tally alone cannot establish that either plan qualifies. This compares two possible plans before a launch. Live approvals would belong to one fixed launch. A group credential measures membership and does not establish a unique person.
+
+The two locally served [WASM](public/semaphore-5.wasm) and [proving](public/semaphore-5.zkey) files are public Semaphore circuit artifacts, depth 5, version 4.13.0. They contain no member or wallet secrets. The browser checks both against the prior [SHA-256 manifest](evidence/public/prover.json) before use. The result is incomplete if either file fails.
+
+In [a Chrome run with public reads](evidence/testnet/fresh-button-live.json) at 1440 and 360 pixels, the fresh proof loop took 2.6 and 2.5 seconds and the full click took 2,837 and 2,776 ms. BSC testnet blocks were 150697978 and 150697985. These two samples are observations, not latency percentiles. [Blocking external requests](evidence/testnet/fresh-button-offline.json) still produced new proofs and clearly labeled the saved Portal fallback.
+
+## Compare the recorded rounds
+
+During the same check the browser separately verifies all [48 saved Semaphore proofs](fixtures/proofs.json) locally, rebuilds the commitment tree and recomputes the launcher scope and funded-wallet message. Four valid proofs do not add votes. Each round includes a second credential for one wallet. B also has one member returning through a second wallet. The totals are 15, 14 and 15. Deposits and membership are synthetic.
 
 The same click sends six unsigned calls to the public BSC testnet RPC at PublicNode. The service can observe the caller’s connection and the fixed quote inputs. It receives no proofs, wallet signatures or personal credentials. The [reader](src/portal.ts) checks chain 97, pins a recent block, queries the native quote and asks Flap’s general `graduationFloorV2` lens about two supply splits. It rechecks the block hash and compares both responses with the integer model. Each example uses 20 equal deposits rounded down to whole wei to approximate $2,000 together. With both rounds at 15 approvals, the 50% plan met the $1,500 creation floor. The 25% plan missed the $3,000 floor.
 
-[Chrome with public reads](evidence/testnet/browser-live.json) returned live results on both tested layouts. The click-to-result samples were 622 ms at 1440 px and 692 ms at 360 px, at blocks 150669468 and 150669471. These two observations do not establish latency percentiles. [Chrome with external requests blocked](evidence/testnet/browser-offline.json) instead displayed **Live read incomplete · Saved Portal result** for the earlier block 150524566. Failed transport or missing data can trigger that fallback. A wrong network, inconsistent hash or mismatched numeric comparison stops the decision.
+In an earlier version that only verified stored proofs, [Chrome with public reads](evidence/testnet/browser-live.json) returned live results on both tested layouts. The click-to-result samples were 622 ms at 1440 px and 692 ms at 360 px, at blocks 150669468 and 150669471. These two observations do not establish latency percentiles. [Chrome with external requests blocked](evidence/testnet/browser-offline.json) instead displayed **Live read incomplete · Saved Portal result** for the earlier block 150524566. Failed transport or missing data can trigger that fallback. A wrong network, inconsistent hash or mismatched numeric comparison stops the decision.
 
 This is a read-only preview. It checks the general creation floor only. It cannot establish factory access, claim settlement or the price at the time of a future launch. All minting, pool and refund assertions belong to the local fork. Use `node --import tsx scripts/verify-browser.ts` to repeat the browser ballot logic in Node and reject modified messages and switched launches.
 
@@ -32,7 +46,7 @@ This is a read-only preview. It checks the general creation floor only. It canno
 
 A separate [browser experiment](evidence/browser/fresh.mjs) generated another 20 synthetic identities, built a different group root, and generated and verified 48 new proofs inside Chrome. [The trial record](evidence/testnet/browser-fork.json) includes the test code hashes, artifact digests, proof timing samples and encoded-vector digest. The first proof includes circuit loading. The next 47 proofs took a median 334.9 ms and p95 437.7 ms to generate. Chrome used only locally intercepted resources. No identity secrets left its temporary test profile.
 
-The runner encoded the new proofs into the same ABI read by [Club.t.sol](tests/Club.t.sol). It used a fresh scratch directory without changing the published fixtures. The independent Node checker accepted all 48 proofs. At the pinned BSC testnet fork block 150518514, the unchanged launcher and Flap Portal again produced 15, 14 and 15 endorsements. All 20 token claims and 40 principal claims passed and the contracts retained no native principal. The test uses synthetic funds, simulated senders and a real verifier deployed inside the fork. It creates no public contracts. The public button checks saved proofs and calls the general Portal lens. Fresh proof generation runs only in this separate experiment.
+The runner encoded the new proofs into the same ABI read by [Club.t.sol](tests/Club.t.sol). It used a fresh scratch directory without changing the published fixtures. The independent Node checker accepted all 48 proofs. At the pinned BSC testnet fork block 150518514, the unchanged launcher and Flap Portal again produced 15, 14 and 15 endorsements. All 20 token claims and 40 principal claims passed and the contracts retained no native principal. The test uses synthetic funds, simulated senders and a real verifier deployed inside the fork. It creates no public contracts. The public button generates a separate 16-proof trial and calls the general Portal lens. Only this 48-proof experiment executes claims and refunds on a local fork.
 
 From a checkout with Node dependencies installed, Chrome available and a completed build, use the commands below. The first browser test blocks all external requests. The second permits the six public reads. The fresh generation trial may download the official depth-five circuit artifacts and uses unsigned RPC reads from the Node and Forge processes. Allow space for a scratch copy. The command reports its output path.
 
@@ -90,7 +104,7 @@ This command reads chain 97, checks [block 150518514](https://testnet.bscscan.co
 ## Where the privacy boundary sits
 
 - A real club would set a cutoff before announcement, require two independent approvers, issue one credential per member and allow appeals before freezing the root. These controls are policy assumptions. The demo uses 20 synthetic identities with no independent issuer.
-- [The isolated Node prover](scripts/proofs.mjs) creates ephemeral identities and sorts their commitments numerically. The entire set is in [the fixture](fixtures/proofs.json). No credential secrets or member lookup service are needed for verification. The public browser verifies saved proofs on demand. Independent enrollment and end-user proving remain future work.
+- [The isolated Node prover](scripts/proofs.mjs) creates ephemeral identities and sorts their commitments numerically. The entire set is in [the fixture](fixtures/proofs.json). No credential secrets or member lookup service are needed for verification. The public browser verifies saved proofs and generates fresh proofs for a synthetic group on demand. Independent enrollment and proof generation by actual club members remain future work.
 - The launcher snapshots the group, verifier, root, round and deadlines. The scope is the integer Keccak digest of ABI-encoded `("ctb/1", uint256(97), launcher)`. The message binds `(bytes32 round, address fundedWallet, "endorse")`. The contract requires the actual funded sender. [The verifier](scripts/verify.ts) reconstructs the commitment tree, factory, launcher addresses and all 48 proofs including the ABI payload used by Solidity.
 - In B, two different wallet messages produce valid proofs with the same scope-specific nullifier. The second endorsement is rejected **after** verification. A different credential for the same wallet also fails. The check and accounting changes are atomic. Launchers have separate scopes.
 - Addresses, amounts, transaction timing, participation and duplicate signals remain public. Credential sharing, issuer collusion, small groups and wallet reuse weaken privacy. The result counts distinct credentials. It cannot establish unique people or organic demand.
@@ -110,7 +124,7 @@ Flap's [launch guide](https://docs.flap.sh/en/flap/v2/developers/pool-launch/bui
 - [Model](tests/local.test.ts) checked 144,024 synthetic combinations and minimum-unit boundaries against an independent formula. The model includes hypothetical 80% pool shares and 0.5× multipliers. The contract supports only 25% and 50%.
 - [Proof timings](evidence/public/prover.json) cover 48/48 valid proofs on a synthetic roster. Resolving depth-five circuit artifacts took 1,357.5 ms. First generation took 349.3 ms. The next 47 median was 160.8 ms and p95 was 209.2 ms. Verification has separate per-proof samples. The [Semaphore SDK](https://docs.semaphore.pse.dev/guides/proofs) is 4.14.5 with 4.13.0 artifacts. Use `node scripts/proofs.mjs` only in a disposable copy to replace randomized fixtures.
 - [Public quote reads](evidence/public/rpc.json) succeeded 31/31 times. First 47.4 ms, then 30 warm calls with median 49.4 ms and p95 66.2 ms. `node scripts/read-latency.mjs` repeats these calls. `npm run probe` overwrites the snapshot with new state. Keep those experiments separate from the pinned replay.
-- [Browser feedback](evidence/browser/README.md) succeeded on 30/30 clicks. First 47.6 ms, median 31.2 ms, p95 31.9 ms. Physical phones, wallet wait and confirmation delays remain unmeasured. See the [manifest](evidence/public/manifest.json) and [recheck](evidence/public/recheck.txt).
+- The earlier [replay feedback check](evidence/browser/README.md) succeeded on 30/30 clicks. Those timings exclude fresh proof generation and live Portal reads. First 47.6 ms, median 31.2 ms, p95 31.9 ms. Physical phones, wallet wait and confirmation delays remain unmeasured. See the [manifest](evidence/public/manifest.json) and [recheck](evidence/public/recheck.txt).
 
 ## Credits
 

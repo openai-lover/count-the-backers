@@ -70,19 +70,24 @@
       "C commits one quarter. Its floor doubles to three thousand."
     ],
     [
-      39.2,
-      44.5,
-      "Now check the Flap Portal directly on BNB testnet."
+      39.12,
+      43.35,
+      "This browser creates sixteen fresh membership proofs."
     ],
     [
-      45,
-      50.6,
-      "The browser also verifies forty-eight proofs from our test members."
+      43.62,
+      47.85,
+      "A second wallet repeats one member. Still fourteen votes."
     ],
     [
-      51,
-      56.5,
-      "Same backing, different liquidity floors. Only A can launch."
+      48.12,
+      52.35,
+      "A new member brings us to fifteen."
+    ],
+    [
+      52.62,
+      56.85,
+      "Flap checks both floors. Only A can launch."
     ],
     [
       57,
@@ -164,7 +169,9 @@
   "checks": [
     2,
     36,
+    42,
     48,
+    54,
     61,
     134
   ],
@@ -175,8 +182,8 @@
   "replayHz": 2,
   "website": "count-the-backers-kyuminkim.vercel.app",
   "verification": [
-    38.8,
+    38.75,
     57,
-    "48 proofs verified"
+    "16 fresh proofs"
   ]
 }
