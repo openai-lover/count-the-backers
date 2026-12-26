@@ -12,7 +12,7 @@ Codebase URL — https://github.com/openai-lover/count-the-backers
 
 App website URL — https://count-the-backers-kyuminkim.vercel.app/
 
-URL of your X post introducing the product — https://x.com/bakincoin/status/2136419965679153447
+URL of your X post introducing the product — https://x.com/AlphaGgang/status/2136670850485244117
 
 Video pitch URL — https://count-the-backers-kyuminkim.vercel.app/pitch.mp4
 
