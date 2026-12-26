@@ -14,11 +14,11 @@
 
 00:00:33  C commits one quarter. Its floor doubles to three thousand.
 
-00:00:39  Our club uses Semaphore to prove membership against a fixed roster.
+00:00:39  Now check the Flap Portal directly on BNB testnet.
 
-00:00:45  The proof hides which entry belongs to the depositing wallet.
+00:00:45  The browser also verifies forty-eight proofs from our test members.
 
-00:00:51  A second wallet can prove membership, but its repeat marker matches.
+00:00:51  Same backing, different liquidity floors. Only A can launch.
 
 00:00:57  We tested all three launchers on a pinned BNB testnet fork.
 

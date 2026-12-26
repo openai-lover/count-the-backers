@@ -62,3 +62,30 @@ summary{padding:12px}
 @media(max-width:890px){.pair{display:block}article+article{border-left:none;border-top:2px dashed #a4a699}.pair:before,.pair:after,header span{display:none}.headline{align-items:start}.marks{margin:8px 0}.amount br{display:block}.origin,.context{align-items:start}.line{align-items:start;flex-direction:column;gap:2px}nav,aside{flex-wrap:wrap}nav button{flex:1}.punches{gap:5px}aside{gap:4px 10px;font-size:15px;padding:10px}.answer{padding-top:7px}.marks strong{font-size:36px}.who h2{font-size:24px}i{height:35px}.logo{font-size:21px}.logo svg{width:32px}.origin,.context,footer{font-size:14px}}
 @media(max-width:590px){main{width:93%}header{padding:6px 0;gap:4px}button{padding:0 9px;font-size:14px}h1{font-size:clamp(27px,6.9vw,36px)}.headline{gap:7px;padding:14px 0}.amount{padding-left:10px}.amount strong{font-size:34px}.amount div{font-size:12px;white-space:nowrap}.pair{margin-top:10px}article{padding:10px}.punches{gap:2px}i{font-size:10px;height:31px}i.duplicate{border-width:2px}.origin,.context,.answer,.who{font-size:13px;gap:5px}.context{margin:9px 0 12px}.marks strong{font-size:29px}.marks small{font-size:15px}.answer b{text-align:right}.logo{font-size:19px;gap:4px}nav{display:grid;grid-template-columns:1fr 1fr;gap:5px}[data-run],[data-fault]{grid-column:span 2;width:100%}dialog{padding:14px}dialog h2{font-size:26px}.line{font-size:14px}.line code,.line a{max-width:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+[data-verify-now]{color:#fff;background:var(--teal);border-color:var(--teal)}
+[data-verify-now]:hover{background:#073d36}
+.lineage{color:var(--teal);font-weight:600}
+.quote strong{display:block;font:700 54px/1.05 'Archivo Narrow',sans-serif;color:var(--badge);letter-spacing:-.03em}
+.quote .answer{margin-top:18px}
+#fresh .verdict{margin:22px 0 12px;font-size:19px;line-height:1.42}
+#fresh .scope{font-size:14px;color:#51564d;margin-bottom:0}
+@media(max-width:890px){
+ header{flex-wrap:wrap}
+ [data-verify-now]{margin-left:auto}
+ .quote{display:grid;grid-template-columns:1fr 1fr}
+ .quote article+article{border-left:2px dashed #989b8e;border-top:0}
+ .quote .who,.quote .answer{display:grid;gap:3px}
+ .quote .answer b{text-align:left}
+ .quote strong{font-size:39px}
+ #fresh .verdict{font-size:16px}
+}
+@media(max-width:615px){
+ .logo{width:100%}
+ header button{flex:1;padding:0 3px;white-space:nowrap}
+ #fresh h2{font-size:24px}
+ #fresh .quote{font-size:13px}
+ .quote .who h3{font-size:20px}
+ .quote strong{font-size:32px}
+ .quote .answer{margin-top:10px}
+ .lineage{clear:both;padding-top:8px;font-size:14px}
+}

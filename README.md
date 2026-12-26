@@ -1,5 +1,11 @@
 # Count the Backers
 
+## Judge walkthrough · 26 December 2026
+
+Verify with public RPC checks 48 recorded Semaphore proofs in the browser and reads Flap Portal previews. A and C both have 15 votes, but only A meets the creation floor. In a separate BSC testnet fork experiment, fresh browser proofs led to 20 claims and 40 refunds. Members and balances are synthetic. No public sale.
+
+[Open the interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the new pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
+
 [Interactive demo](https://count-the-backers-kyuminkim.vercel.app/) · [English pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/count-the-backers/blob/873d04a28c0d6f9af6809d7858f26d28f2544cd3/contracts/Backers.sol) · [Release checks](deployments/release.json)
 
 **Twenty wallets. One endorsement changes the launch.**
@@ -10,7 +16,35 @@
 2. Open **Inspect evidence** to trace the pool in A and principal refunds in B.
 3. Compare C’s fixed pool share with its creation floor. Try **Test a missing quote** to see how uncertainty is handled.
 
-The public site is a 22-second replay with no wallet prompts. It shows recorded contract execution on a **local fork of BSC testnet** with synthetic balances and membership. The project has created no public token or pool. No money is collected.
+The default view is a 22-second replay with no wallet prompts. It shows recorded contract execution on a **local fork of BSC testnet** with synthetic balances and membership. The project has created no public token or pool. No money is collected.
+
+## Verify the votes and compare A with C
+
+Select **Verify with public RPC**. The browser checks all [48 saved Semaphore proofs](fixtures/proofs.json) locally, rebuilds the commitment tree and recomputes the launcher scope and funded-wallet message. Four valid proofs do not add votes. Each round includes a second credential for one wallet. B also has one member returning through a second wallet. The totals are 15, 14 and 15. Deposits and membership are synthetic.
+
+The same click sends six unsigned calls to the public BSC testnet RPC at PublicNode. The service can observe the caller’s connection and the fixed quote inputs. It receives no proofs, wallet signatures or personal credentials. The [reader](src/portal.ts) checks chain 97, pins a recent block, queries the native quote and asks Flap’s general `graduationFloorV2` lens about two supply splits. It rechecks the block hash and compares both responses with the integer model. Each example uses 20 equal deposits rounded down to whole wei to approximate $2,000 together. With both rounds at 15 approvals, the 50% plan met the $1,500 creation floor. The 25% plan missed the $3,000 floor.
+
+[Chrome with public reads](evidence/testnet/browser-live.json) returned live results on both tested layouts. The click-to-result samples were 622 ms at 1440 px and 692 ms at 360 px, at blocks 150669468 and 150669471. These two observations do not establish latency percentiles. [Chrome with external requests blocked](evidence/testnet/browser-offline.json) instead displayed **Live read incomplete · Saved Portal result** for the earlier block 150524566. Failed transport or missing data can trigger that fallback. A wrong network, inconsistent hash or mismatched numeric comparison stops the decision.
+
+This is a read-only preview. It checks the general creation floor only. It cannot establish factory access, claim settlement or the price at the time of a future launch. All minting, pool and refund assertions belong to the local fork. Use `node --import tsx scripts/verify-browser.ts` to repeat the browser ballot logic in Node and reject modified messages and switched launches.
+
+## Fresh proofs from Chrome into the fork
+
+A separate [browser experiment](evidence/browser/fresh.mjs) generated another 20 synthetic identities, built a different group root, and generated and verified 48 new proofs inside Chrome. [The trial record](evidence/testnet/browser-fork.json) includes the test code hashes, artifact digests, proof timing samples and encoded-vector digest. The first proof includes circuit loading. The next 47 proofs took a median 334.9 ms and p95 437.7 ms to generate. Chrome used only locally intercepted resources. No identity secrets left its temporary test profile.
+
+The runner encoded the new proofs into the same ABI read by [Club.t.sol](tests/Club.t.sol). It used a fresh scratch directory without changing the published fixtures. The independent Node checker accepted all 48 proofs. At the pinned BSC testnet fork block 150518514, the unchanged launcher and Flap Portal again produced 15, 14 and 15 endorsements. All 20 token claims and 40 principal claims passed and the contracts retained no native principal. The test uses synthetic funds, simulated senders and a real verifier deployed inside the fork. It creates no public contracts. The public button checks saved proofs and calls the general Portal lens. Fresh proof generation runs only in this separate experiment.
+
+From a checkout with Node dependencies installed, Chrome available and a completed build, use the commands below. The first browser test blocks all external requests. The second permits the six public reads. The fresh generation trial may download the official depth-five circuit artifacts and uses unsigned RPC reads from the Node and Forge processes. Allow space for a scratch copy. The command reports its output path.
+
+```sh
+npm ci --prefix evidence/browser --ignore-scripts
+node evidence/browser/button.mjs
+node evidence/browser/button.mjs --live
+scratch=$(mktemp -d)
+node evidence/browser/fresh.mjs "$scratch"
+```
+
+The launcher addresses in this trial are deterministic local addresses. New proofs, synthetic identities, timing and vector hashes vary. An unavailable archive or a failed fork run leaves the end-to-end check unresolved.
 
 ## What the public testnet verified
 
@@ -56,7 +90,7 @@ This command reads chain 97, checks [block 150518514](https://testnet.bscscan.co
 ## Where the privacy boundary sits
 
 - A real club would set a cutoff before announcement, require two independent approvers, issue one credential per member and allow appeals before freezing the root. These controls are policy assumptions. The demo uses 20 synthetic identities with no independent issuer.
-- [The isolated Node prover](scripts/proofs.mjs) creates ephemeral identities and sorts their commitments numerically. The entire set is in [the fixture](fixtures/proofs.json). No credential secrets or member lookup service are needed for verification. The browser is a viewer. Device-side enrollment and proving in a browser worker remain future work.
+- [The isolated Node prover](scripts/proofs.mjs) creates ephemeral identities and sorts their commitments numerically. The entire set is in [the fixture](fixtures/proofs.json). No credential secrets or member lookup service are needed for verification. The public browser verifies saved proofs on demand. Independent enrollment and end-user proving remain future work.
 - The launcher snapshots the group, verifier, root, round and deadlines. The scope is the integer Keccak digest of ABI-encoded `("ctb/1", uint256(97), launcher)`. The message binds `(bytes32 round, address fundedWallet, "endorse")`. The contract requires the actual funded sender. [The verifier](scripts/verify.ts) reconstructs the commitment tree, factory, launcher addresses and all 48 proofs including the ABI payload used by Solidity.
 - In B, two different wallet messages produce valid proofs with the same scope-specific nullifier. The second endorsement is rejected **after** verification. A different credential for the same wallet also fails. The check and accounting changes are atomic. Launchers have separate scopes.
 - Addresses, amounts, transaction timing, participation and duplicate signals remain public. Credential sharing, issuer collusion, small groups and wallet reuse weaken privacy. The result counts distinct credentials. It cannot establish unique people or organic demand.

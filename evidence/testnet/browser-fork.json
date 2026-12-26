@@ -1,0 +1,337 @@
+{
+  "startedAt": "2026-12-26T05:19:27.718Z",
+  "endedAt": "2026-12-26T05:20:09.673Z",
+  "scope": "Fresh Chrome-generated proofs, temporary synthetic members and a local BSC testnet fork. RPC reads only. No public launch or user data.",
+  "version": "159.0.8154.113",
+  "foreignBrowserRequests": 0,
+  "circuitHashes": {
+    "wasm": "74ee373fc66bf81ca89de52602b555f16ef0e54c0e36e5b69c6e109d146acfb5",
+    "zkey": "a1431c24dc49e98d07d48e7bdacc002875bcb02a799d9156c6aa6bcbe0838926"
+  },
+  "inputs": {
+    "evidence/browser/member.js": "64c5538f82217718e5ae0f925dfc9adc49f5e27e678e7af691a184a0a65e644e",
+    "evidence/browser/fresh.mjs": "2420bd15703b14644f7b71b1cab9d232bfd6b6aa41863129a05b3ae3fc4da880",
+    "contracts/Backers.sol": "8a277896ab1c957ca612e2a8e8ea39c9c170b39cb13312fda27a2e01ad9c7a83",
+    "tests/Club.t.sol": "a8d14e0354c893c97acec0fda6fc11199b72a742b7a57d1c72d3e42651ff287d",
+    "scripts/verify.ts": "5bf71628ffc79400a5594c2fd63f08aae7b12a34205d56c0aaa70dfcd43fe087",
+    "scripts/verify-fork.mjs": "b0f1bbd425393bb24fb4a9300e3d50788d3a80f5809393fa0ee5061fc9ce8570"
+  },
+  "browserBundle": "bf2ea9896bc16c1d030e7bb331f84f9b82227d6a25fc337afd4040c2b7544a4b",
+  "vectorHash": "41e87cdcc0ed692fd98c0b3c5eeb590024ff5816b794098ec75dfcf78e46ae84",
+  "changedGroupRoot": true,
+  "proofs": 48,
+  "firstMs": 483.8,
+  "warm": {
+    "n": 47,
+    "medianMs": 334.9,
+    "p95Ms": 437.7
+  },
+  "forkBlock": 150518514,
+  "approvals": [
+    15,
+    14,
+    15
+  ],
+  "claims": 20,
+  "refunds": 40,
+  "liquidityFloorUsd": [
+    1500,
+    1500,
+    3000
+  ],
+  "balancesAfterClaims": [
+    0,
+    0,
+    0
+  ],
+  "timings": [
+    {
+      "round": 1,
+      "sample": 0,
+      "generateMs": 483.8,
+      "verifyMs": 13.9
+    },
+    {
+      "round": 1,
+      "sample": 1,
+      "generateMs": 345,
+      "verifyMs": 12.5
+    },
+    {
+      "round": 1,
+      "sample": 2,
+      "generateMs": 327.3,
+      "verifyMs": 17.5
+    },
+    {
+      "round": 1,
+      "sample": 3,
+      "generateMs": 340.8,
+      "verifyMs": 12.4
+    },
+    {
+      "round": 1,
+      "sample": 4,
+      "generateMs": 398.6,
+      "verifyMs": 12.9
+    },
+    {
+      "round": 1,
+      "sample": 5,
+      "generateMs": 399.3,
+      "verifyMs": 15.8
+    },
+    {
+      "round": 1,
+      "sample": 6,
+      "generateMs": 640.6,
+      "verifyMs": 13.8
+    },
+    {
+      "round": 1,
+      "sample": 7,
+      "generateMs": 348.2,
+      "verifyMs": 12.4
+    },
+    {
+      "round": 1,
+      "sample": 8,
+      "generateMs": 346.5,
+      "verifyMs": 12.6
+    },
+    {
+      "round": 1,
+      "sample": 9,
+      "generateMs": 319.9,
+      "verifyMs": 11.6
+    },
+    {
+      "round": 1,
+      "sample": 10,
+      "generateMs": 320,
+      "verifyMs": 14
+    },
+    {
+      "round": 1,
+      "sample": 11,
+      "generateMs": 337.2,
+      "verifyMs": 11.5
+    },
+    {
+      "round": 1,
+      "sample": 12,
+      "generateMs": 330.7,
+      "verifyMs": 12
+    },
+    {
+      "round": 1,
+      "sample": 13,
+      "generateMs": 350,
+      "verifyMs": 12
+    },
+    {
+      "round": 1,
+      "sample": 14,
+      "generateMs": 437.7,
+      "verifyMs": 13.2
+    },
+    {
+      "round": 1,
+      "sample": 15,
+      "generateMs": 377,
+      "verifyMs": 13.3
+    },
+    {
+      "round": 2,
+      "sample": 0,
+      "generateMs": 340.9,
+      "verifyMs": 12.9
+    },
+    {
+      "round": 2,
+      "sample": 1,
+      "generateMs": 365.4,
+      "verifyMs": 11.6
+    },
+    {
+      "round": 2,
+      "sample": 2,
+      "generateMs": 356.1,
+      "verifyMs": 11.8
+    },
+    {
+      "round": 2,
+      "sample": 3,
+      "generateMs": 316.8,
+      "verifyMs": 12.1
+    },
+    {
+      "round": 2,
+      "sample": 4,
+      "generateMs": 300.2,
+      "verifyMs": 11.2
+    },
+    {
+      "round": 2,
+      "sample": 5,
+      "generateMs": 317.5,
+      "verifyMs": 11.9
+    },
+    {
+      "round": 2,
+      "sample": 6,
+      "generateMs": 339.2,
+      "verifyMs": 11.2
+    },
+    {
+      "round": 2,
+      "sample": 7,
+      "generateMs": 320.5,
+      "verifyMs": 11.3
+    },
+    {
+      "round": 2,
+      "sample": 8,
+      "generateMs": 305,
+      "verifyMs": 11.6
+    },
+    {
+      "round": 2,
+      "sample": 9,
+      "generateMs": 270.3,
+      "verifyMs": 10.4
+    },
+    {
+      "round": 2,
+      "sample": 10,
+      "generateMs": 294.1,
+      "verifyMs": 12.5
+    },
+    {
+      "round": 2,
+      "sample": 11,
+      "generateMs": 332.1,
+      "verifyMs": 11.5
+    },
+    {
+      "round": 2,
+      "sample": 12,
+      "generateMs": 324.5,
+      "verifyMs": 11.9
+    },
+    {
+      "round": 2,
+      "sample": 13,
+      "generateMs": 315.2,
+      "verifyMs": 12.2
+    },
+    {
+      "round": 2,
+      "sample": 14,
+      "generateMs": 325,
+      "verifyMs": 11.2
+    },
+    {
+      "round": 2,
+      "sample": 15,
+      "generateMs": 331.2,
+      "verifyMs": 11.9
+    },
+    {
+      "round": 3,
+      "sample": 0,
+      "generateMs": 327.1,
+      "verifyMs": 11
+    },
+    {
+      "round": 3,
+      "sample": 1,
+      "generateMs": 351.3,
+      "verifyMs": 11.7
+    },
+    {
+      "round": 3,
+      "sample": 2,
+      "generateMs": 635.1,
+      "verifyMs": 15.1
+    },
+    {
+      "round": 3,
+      "sample": 3,
+      "generateMs": 334.9,
+      "verifyMs": 11.1
+    },
+    {
+      "round": 3,
+      "sample": 4,
+      "generateMs": 314.5,
+      "verifyMs": 11.8
+    },
+    {
+      "round": 3,
+      "sample": 5,
+      "generateMs": 331.1,
+      "verifyMs": 11.9
+    },
+    {
+      "round": 3,
+      "sample": 6,
+      "generateMs": 354.1,
+      "verifyMs": 11.9
+    },
+    {
+      "round": 3,
+      "sample": 7,
+      "generateMs": 371,
+      "verifyMs": 13.6
+    },
+    {
+      "round": 3,
+      "sample": 8,
+      "generateMs": 364,
+      "verifyMs": 12.5
+    },
+    {
+      "round": 3,
+      "sample": 9,
+      "generateMs": 349.6,
+      "verifyMs": 12.6
+    },
+    {
+      "round": 3,
+      "sample": 10,
+      "generateMs": 333.6,
+      "verifyMs": 13
+    },
+    {
+      "round": 3,
+      "sample": 11,
+      "generateMs": 338.5,
+      "verifyMs": 11.8
+    },
+    {
+      "round": 3,
+      "sample": 12,
+      "generateMs": 313.6,
+      "verifyMs": 11.6
+    },
+    {
+      "round": 3,
+      "sample": 13,
+      "generateMs": 311.9,
+      "verifyMs": 11.4
+    },
+    {
+      "round": 3,
+      "sample": 14,
+      "generateMs": 320.4,
+      "verifyMs": 12.3
+    },
+    {
+      "round": 3,
+      "sample": 15,
+      "generateMs": 366.6,
+      "verifyMs": 12
+    }
+  ]
+}

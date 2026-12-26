@@ -1,0 +1,29 @@
+{
+  "slug": "count-the-backers",
+  "recordedAt": "2026-12-26T05:17:23.313Z",
+  "browser": "159.0.8154.113",
+  "indexHash": "a52708eb065374fb181a0b9ad8af2824302647b917acd1800e6b81baba5555b8",
+  "scope": "Isolated loopback production build. Read-only public Portal RPC enabled. No wallets or public transactions.",
+  "views": [
+    {
+      "width": 1440,
+      "result": "Live Portal read · BSC 97 · Block 150669468\n\nRound A\n15 approvals\n\n50% of supply in the pool\n\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\nRound C\n15 approvals\n\n25% of supply in the pool\n\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\n48 proofs verified in this browser. B repeats a credential and stops at 14. A and C both clear the vote. Flap decides the floor.\n\nSynthetic club and deposits. General Portal preview at the quoted price. No public launch, trade or wallet signature.",
+      "elapsedMs": 622,
+      "rpcCalls": 6,
+      "bodyWidth": 1440,
+      "dialogViewport": 816,
+      "dialogWidth": 816,
+      "replayButtons": "clicked"
+    },
+    {
+      "width": 360,
+      "result": "Live Portal read · BSC 97 · Block 150669471\n\nRound A\n15 approvals\n\n50% of supply in the pool\n\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\nRound C\n15 approvals\n\n25% of supply in the pool\n\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\n48 proofs verified in this browser. B repeats a credential and stops at 14. A and C both clear the vote. Flap decides the floor.\n\nSynthetic club and deposits. General Portal preview at the quoted price. No public launch, trade or wallet signature.",
+      "elapsedMs": 692,
+      "rpcCalls": 6,
+      "bodyWidth": 360,
+      "dialogViewport": 318,
+      "dialogWidth": 318,
+      "replayButtons": "clicked"
+    }
+  ]
+}

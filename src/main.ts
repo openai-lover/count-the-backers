@@ -18,13 +18,13 @@ const floor=(w:string)=>Number(BigInt(w)/WAD).toLocaleString('en-US')
 const at=(s:string)=>document.querySelector<HTMLElement>(s)!
 document.title='Count the Backers · Club editions'
 at('main').innerHTML=`
-<header><div class="logo"><svg width="44" height="35" viewBox="0 0 44 35" aria-hidden="true"><g fill="currentColor"><path d="M0 12h4v23H0zm7-8h4v31H7zm7 4h4v27h-4zm7-8h4v35h-4zm7 11h4v24h-4z"/><path d="m33 20 4 4 5-8 2 2-7 12-6-7z"/></g></svg>Count the Backers</div><span>Creators’ club &nbsp; / &nbsp; Edition 01</span><button data-evidence>Inspect evidence</button></header>
+<header><div class="logo"><svg width="44" height="35" viewBox="0 0 44 35" aria-hidden="true"><g fill="currentColor"><path d="M0 12h4v23H0zm7-8h4v31H7zm7 4h4v27h-4zm7-8h4v35h-4zm7 11h4v24h-4z"/><path d="m33 20 4 4 5-8 2 2-7 12-6-7z"/></g></svg>Count the Backers</div><span>Creators’ club &nbsp; / &nbsp; Edition 01</span><button data-verify-now title="Reads public BSC testnet data via PublicNode. No wallet or transaction.">Verify with public RPC</button><button data-evidence>Inspect evidence</button></header>
 <div class="headline"><h1>Twenty wallets funded each round.<br>Which one can launch?</h1><div class="amount"><strong>2,000</strong><div>units per round <br>20 × 100 each</div></div></div>
 <div class="origin"><b>Illustration</b><span>Deposits stay fixed. Each round needs 15 distinct credentials.</span></div>
 <section id="results" aria-live="polite"></section>
 <nav id="transport" aria-label="Replay controls"></nav>
 <footer><b>Semaphore</b> verifies membership. The launcher counts once. <b>Flap</b> sets liquidity floors and creates the pool.<br>Funders can claim their share or a refund regardless of endorsement. No public sale.</footer>`
-const evidence=`<h2 id="modal">Pinned fork evidence</h2><p>Local execution against BSC testnet state at block ${chain.blockNumber}. Synthetic balances and members. No public launch or transactions.</p>
+const evidence=`<section id="source"><h2 id="modal">Pinned fork evidence</h2><p>Local execution against BSC testnet state at block ${chain.blockNumber}. Synthetic balances and members. No public launch or transactions.</p>
 <h3>Semaphore · 48 verified proofs</h3><p>Group of 20 credentials. The second wallet in B submitted a fresh valid proof with an already used nullifier. Wallets and deposit times stay public. Issuers can collude.</p>
 <div class="line"><b>Warm proofs · ${proof.warm.n} samples</b><span>${proof.warm.medianMs} ms median / ${proof.warm.p95Ms} ms p95</span></div>
 <h3>Flap Pool Launch · v1.3.0</h3><p>Read on ${chain.observedAt}. Portal quote of $600 per test BNB. Each fork round used 20 × 0.166666666666666666 test BNB. The illustration rounds this to 2,000 units.</p>
@@ -32,7 +32,7 @@ const evidence=`<h2 id="modal">Pinned fork evidence</h2><p>Local execution again
 <div class="line"><b>A · Pool on fork</b><code>${pool}</code></div><div class="line"><b>A · Token</b><code>${token}</code></div>
 <div class="line"><b>LP at 0x…dead</b><code>${burned} base units</code></div>
 <p>Pool allocation 500,000, reserve 500,000. All 20 A claims and all 40 B and C refunds were checked locally. No public transaction IDs.</p>
-<details><summary>Reproduction and raw logs</summary><p>Run <code>npm run verify:case</code> for proof checks and <code>npm run fork</code> with an archive RPC to repeat the launch.</p><pre>${logs}</pre></details>`
+<details><summary>Reproduction and raw logs</summary><p>Run <code>npm run verify:case</code> for proof checks and <code>npm run fork</code> with an archive RPC to repeat the launch.</p><pre>${logs}</pre></details></section><section id="fresh" hidden><h2 id="fresh-title">Flap creation floors</h2><p id="checking" role="status"></p><div data-verify-result aria-live="polite"></div></section>`
 function ticket(a:boolean,n:number){
  const ready=n>=2,closed=n>=3,ok=ready&&a,origin=closed&&available
  const total=ready?votes[a?0:1]??14:14
@@ -53,3 +53,37 @@ function frame(n:number){
  <div class="context"><b>${n===0?'Ready':n===1?'Comparing':n===2?'Semaphore':n===3?'Flap Portal':fault?'Local test':'Pinned fork'}</b><span>${n<3?'Synthetic club roster. No wallet needed.':n<4?'BSC 97 · Local fork with synthetic balances.':fault?'The original fork record stays intact.':'A sent LP tokens to 0x…dead. B and C returned principal. No public launch.'}</span></div>`
 }
 player('Replay the final endorsement',[0,5,5,6,6],frame,evidence)
+
+const button=at('[data-verify-now]') as HTMLButtonElement
+const modal=document.querySelector('dialog')!
+function panel(fresh:boolean){
+ at('#fresh').hidden=!fresh
+ at('#source').hidden=fresh
+ modal.setAttribute('aria-labelledby',fresh?'fresh-title':'modal')
+}
+at('[data-evidence]').addEventListener('click',()=>panel(false),true)
+button.onclick=async()=>{
+ if(at('[data-run]').textContent==='Pause')at('[data-run]').click()
+ panel(true)
+ const result=at('[data-verify-result]'),status=at('#checking')
+ result.replaceChildren()
+ button.disabled=true
+ status.textContent='Checking the Flap Portal on BSC testnet via PublicNode…'
+ modal.showModal()
+ try{
+  const [{verifyBallots},{liveOrArchive}]=await Promise.all([import('./ballots.ts'),import('./portal.ts')])
+  const [votes,read]=await Promise.all([verifyBallots(undefined,n=>{
+   if(n%8===0)status.textContent=n+' of 48 saved Semaphore proofs checked. Reading Flap floors…'
+  }),liveOrArchive()])
+  const amount=(wad:bigint)=>'$'+(Number(wad)/1e18).toLocaleString('en-US',{maximumFractionDigits:2})
+  const [a,b,c]=votes.approvals
+  const lineage=read.live?'Live Portal read':'Live read incomplete · Saved Portal result'
+  result.innerHTML=`<p class="lineage">${lineage} · BSC 97 · <a target="_blank" rel="noreferrer" href="https://testnet.bscscan.com/block/${read.height}">Block ${read.height}</a></p>
+  <div class="pair quote">${read.rows.map((r,i)=>`<article class="${r.create?'':'rust'}"><div class="who"><h3>Round ${i?'C':'A'}</h3><b>${i?c:a} approvals</b></div><p>${r.share}% of supply in the pool</p><strong>${amount(r.floor)}</strong> creation floor
+  <div class="answer"><span>≈ ${amount(r.raised)} raised</span><b>${r.create?'Floor met':'Below floor'}</b></div></article>`).join('')}</div>
+  <p class="verdict"><b>${votes.checked} proofs verified in this browser.</b> B repeats a credential and stops at ${b}. A and C both clear the vote. Flap decides the floor.</p>
+  <p class="scope">Synthetic club and deposits. General Portal preview at the quoted price. No public launch, trade or wallet signature.</p>`
+ }catch{
+  result.textContent='Check incomplete. Evidence or a Portal response did not verify. No launch decision.'
+ }finally{status.textContent='';button.disabled=false}
+}

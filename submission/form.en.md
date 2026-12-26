@@ -1,5 +1,13 @@
 # Count the Backers
 
+## Judge walkthrough · 26 December 2026
+
+Verify with public RPC checks 48 recorded Semaphore proofs in the browser and reads Flap Portal previews. A and C both have 15 votes, but only A meets the creation floor. In a separate BSC testnet fork experiment, fresh browser proofs led to 20 claims and 40 refunds. Members and balances are synthetic. No public sale.
+
+[Open the interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the new pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](../media/capture.json)
+
+## Previous submission record
+
 ## HackQuest entry fields
 
 BNB Privacy Hackathon · SUBMITTED · 2026-12-25 UTC

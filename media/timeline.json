@@ -70,19 +70,19 @@
       "C commits one quarter. Its floor doubles to three thousand."
     ],
     [
-      39,
-      45,
-      "Our club uses Semaphore to prove membership against a fixed roster."
+      39.2,
+      44.5,
+      "Now check the Flap Portal directly on BNB testnet."
     ],
     [
       45,
-      51,
-      "The proof hides which entry belongs to the depositing wallet."
+      50.6,
+      "The browser also verifies forty-eight proofs from our test members."
     ],
     [
       51,
-      57,
-      "A second wallet can prove membership, but its repeat marker matches."
+      56.5,
+      "Same backing, different liquidity floors. Only A can launch."
     ],
     [
       57,
@@ -160,13 +160,12 @@
       "Replay the final endorsement and inspect the fork evidence."
     ]
   ],
-  "thumb": 24,
+  "thumb": 48,
   "checks": [
-    3,
-    12,
-    24,
-    57,
-    92,
+    2,
+    36,
+    48,
+    61,
     134
   ],
   "viewport": [
@@ -174,5 +173,10 @@
     720
   ],
   "replayHz": 2,
-  "website": "count-the-backers-kyuminkim.vercel.app"
+  "website": "count-the-backers-kyuminkim.vercel.app",
+  "verification": [
+    38.8,
+    57,
+    "48 proofs verified"
+  ]
 }
