@@ -1,0 +1,9 @@
+/* Use physical brass counters for existing votes. The final counter carries the live response. */
+.coins span:not(:last-child){background:transparent url('/voting.webp') center/100% 100% no-repeat;color:#3d2b12;text-shadow:0 .7px .5px #fffad5;box-shadow:0 2px 0 #926122,0 4px 1px #694414,0 7px 7px #001d21a6}
+.coins span:not(:last-child):before{border:0;inset:0;background:linear-gradient(114deg,transparent 30%,#fff8df5c 46%,transparent 63%);background-position:100% 0;background-size:300% 100%;pointer-events:none}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+ .ticket:hover .coins span:not(:last-child):before{animation:glint .66s ease-out both}
+ .ticket:hover .coins span:nth-child(2n):before{animation-delay:.045s}
+ .ticket:hover .coins span:nth-child(3n):before{animation-delay:.085s}
+}
+@keyframes glint{from{background-position:100% 0}to{background-position:0 0}}

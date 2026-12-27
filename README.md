@@ -2,9 +2,10 @@
 
 ## Interactive edition
 
-Try Same member, then New member. With 15 votes, switch the pool share. The ticket is an illustration. Prove & check Flap generates fresh proofs and reads the Portal.
+Try casting the last vote as a returning member, then as a new one. Change the pool share to see whether the same funds qualify. Check Flap generates proofs with synthetic members and reads Portal previews without launching a sale.
 
 [Open the updated app](https://count-the-backers-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 
 ## Current browser check
 

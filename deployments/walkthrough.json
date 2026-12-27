@@ -1,10 +1,10 @@
 {
-  "previousRevision": "e33a807b6bf374e79fa106ab4a3f64f559c294d4",
-  "scope": "Interactive UI update. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "8f10f97bfcdc23e16c5a77ac4ef4f6b582382d5f",
+  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
   "tests": 13,
   "version": "2026-12-27",
   "sourceFiles": {
-    "deployments/web.tar.gz": "0832659935d054ea9baa1ded0d05c6c4405053e739dd04227420f0e227cd41e3",
+    "deployments/web.tar.gz": "0d84980d479c8d4447bdd792796452435171e5c71196193d1d318cb3e7777434",
     "media/pitch.mp4": "74090f56abdbfca25c7f2d08313698f52975f7f7cf96dec070837e0d738612d3",
     "media/captions.en.srt": "b5540b9157e37bed56a9755aa614fe01739d49c34d237595792a730997fe4b19",
     "media/thumbnail.png": "eb8d93968395f08d1525ae1fb5f47c1bcabea0842e5eda2f0e61900d4295e9e4"
@@ -18,16 +18,18 @@
     "assets/archivo-latin-600-normal-DwYieO8P.woff": "d8536b902812ad5fd85a6da4a11d88057415ed98f6b27b600a3f6497d6340df6",
     "assets/archivo-narrow-latin-700-normal-DtADLsoy.woff2": "062eae97e718b8a39ff5861d08046755eaf4c6f27f9a0fe861116d9d1305d6bf",
     "assets/archivo-narrow-latin-700-normal-DxmyBkwC.woff": "41d185818de0c98750d65149b4468c34f77ba99692812c31bae7109b08669413",
-    "assets/ballots-CIWmLRU7.js": "68abffa563d320ec37b7da8420d4718550a61458597013d014d7e5ea433db820",
+    "assets/ballots-BEq0GIkA.js": "72912ce69058e7ef82495a8b2f40c19188a096b2f3629b3062a9d7d2427b5c10",
     "assets/encodeAbiParameters-DXcA1baU.js": "ee5c079ebb41f6d23ea9dbb7e354627044e7d527811b4cee09a1756491ec29be",
-    "assets/fresh-COnf6LVW.js": "3485ed677e0557e6bce55945a0026d14c7f9fc466669104705d88799b3089a96",
+    "assets/fresh-CPlh7EnY.js": "573577ba37a8d27dcbb8ce72bd53672a1d14e4a230a564eaaf79c7eead7ae73a",
     "assets/getContractAddress-BIuclkn7.js": "c2c7ad314e6966cf8df8c6c7eb9e704d00c6fe62de71426278fb1aab3346bf77",
-    "assets/index-Bmyg4SV_.css": "673b5392c0c5051f4bbb5c9d6f53407cde00938a300607f9f1a41c190781b071",
-    "assets/index-C42xGN1q.js": "99ee6b67dd607cfa3a6128c238c637b86e0b5cff6a12461b477c480ed8e73d1b",
-    "assets/portal-Cw0no8tz.js": "6cb00cb18ea0bfd32b45735f5a98f6fd9906ca280f0ced2f0ce20bd868e89975",
-    "index.html": "8e7b35bbb37d570ab15a974cf97dec94330f1aab99aaae28155a8439c4a0dcad",
+    "assets/index-D_jMPivE.css": "bc6179c10c7d4d05c3b83a465b5c7e19fa69bf9ca023b695a4f6305204c32d30",
+    "assets/index-vBNnFlyi.js": "8f240f41c3069207b97737ea9010597e326a9bb0a74f888c9e199b9e256ea186",
+    "assets/portal-CzIIOw94.js": "0888286336f85c5230e819d8f8e8805913e75a17bbe3797c8b62a22c8c8f8319",
+    "index.html": "f4b7a3fe2f8344c1b2841ba7f441ce8e805d86b684112712fc35e2eaa49364a3",
+    "mark.svg": "f03e4fe5a367b852564bbaece5ff622e18c210cbcff40062ab7ad51f62670966",
     "semaphore-5.wasm": "74ee373fc66bf81ca89de52602b555f16ef0e54c0e36e5b69c6e109d146acfb5",
-    "semaphore-5.zkey": "a1431c24dc49e98d07d48e7bdacc002875bcb02a799d9156c6aa6bcbe0838926"
+    "semaphore-5.zkey": "a1431c24dc49e98d07d48e7bdacc002875bcb02a799d9156c6aa6bcbe0838926",
+    "voting.webp": "48683530a5430c8ace382265c27ac1883490cad562d5c570c499ad577a2de32f"
   },
   "duration": 135,
   "verification": {
