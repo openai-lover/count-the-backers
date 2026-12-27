@@ -1,5 +1,11 @@
 # Count the Backers
 
+## Interactive edition
+
+Try Same member, then New member. With 15 votes, switch the pool share. The ticket is an illustration. Prove & check Flap generates fresh proofs and reads the Portal.
+
+[Open the updated app](https://count-the-backers-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+
 ## Current browser check
 
 Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
