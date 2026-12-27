@@ -1,128 +1,74 @@
 1
-00:00:00,000 --> 00:00:05,000
-Twenty wallets fund each
-round. Which one can launch?
+00:00:00,180 --> 00:00:08,840
+Can a member cast the deciding vote
+by switching wallets? Watch the last spot.
 
 2
-00:00:05,000 --> 00:00:10,000
-A gets a new endorsement.
-B repeats a credential.
+00:00:09,180 --> 00:00:17,840
+A new member brings us to fifteen.
+Now Flap checks the funding requirement.
 
 3
-00:00:10,000 --> 00:00:16,000
-On our testnet fork, A launches
-and B returns every deposit.
+00:00:18,180 --> 00:00:26,840
+In a separate round, a smaller pool
+share doubles the funding requirement.
 
 4
-00:00:16,000 --> 00:00:22,000
-C has fifteen approvals too.
-Why does Flap hold it back?
+00:00:27,180 --> 00:00:35,840
+Each round raised 2,000 units. Only A
+had enough votes and enough funding.
 
 5
-00:00:22,000 --> 00:00:28,000
-In this illustration, every
-round raises two thousand units.
+00:00:36,180 --> 00:00:44,840
+B lacked one vote. C fell short
+on funding. All 40 refunds were claimed.
 
 6
-00:00:28,000 --> 00:00:33,000
-A puts half the supply in the
-pool and clears the floor.
+00:00:45,180 --> 00:00:53,840
+Without a price, the club cannot check
+the minimum. The launch has to wait.
 
 7
-00:00:33,000 --> 00:00:39,000
-C commits one quarter. Its
-floor doubles to three thousand.
+00:00:54,180 --> 00:01:02,840
+Restore the price and the club
+can compare its funds with Flap’s minimum.
 
 8
-00:00:39,120 --> 00:00:43,350
-This browser creates sixteen
-fresh membership proofs.
+00:01:03,180 --> 00:01:11,840
+Your browser makes sixteen proofs from
+synthetic cards. One card appears twice.
 
 9
-00:00:43,620 --> 00:00:47,850
-A second wallet repeats one
-member. Still fourteen votes.
+00:01:12,180 --> 00:01:20,840
+Flap quotes a minimum of 1,500 for
+half the supply and 3,000 for a quarter.
 
 10
-00:00:48,120 --> 00:00:52,350
-A new member brings us to fifteen.
+00:01:21,180 --> 00:01:29,840
+We ran the three launches on a local
+testnet fork with synthetic balances.
 
 11
-00:00:52,620 --> 00:00:56,850
-Flap checks both floors.
-Only A can launch.
+00:01:30,180 --> 00:01:38,840
+Semaphore checks membership. The club
+must still issue one card per person.
 
 12
-00:00:57,000 --> 00:01:02,000
-We tested all three launchers
-on a pinned BNB testnet fork.
+00:01:39,180 --> 00:01:47,840
+Flap creates the token and its pool. The
+launcher reserves tokens for depositors.
 
 13
-00:01:02,000 --> 00:01:07,000
-These members and balances are
-synthetic. No public sale took place.
+00:01:48,180 --> 00:01:56,840
+The same card comes back through a second
+wallet. The count stays at fourteen.
 
 14
-00:01:07,000 --> 00:01:12,000
-Flap checks the liquidity floor
-and creates the token and pool.
+00:01:57,180 --> 00:02:05,840
+A new card clears the vote. Watch
+what happens when the pool share shrinks.
 
 15
-00:01:12,000 --> 00:01:18,000
-Liquidity tokens go to the dead
-address in that same transaction.
-
-16
-00:01:18,000 --> 00:01:23,000
-The launcher receives the other
-half for its twenty depositors.
-
-17
-00:01:23,000 --> 00:01:28,000
-Each depositor claims one
-twentieth of the reserve in A.
-
-18
-00:01:28,000 --> 00:01:34,000
-Every depositor in B gets their
-principal back exactly once.
-
-19
-00:01:34,000 --> 00:01:39,000
-If the price is missing, this
-rehearsal holds the launch.
-
-20
-00:01:39,000 --> 00:01:44,000
-Once time runs out, a stalled
-round can open refunds.
-
-21
-00:01:44,000 --> 00:01:49,000
-Wallets, amounts and timing
-stay visible to an observer.
-
-22
-00:01:49,000 --> 00:01:55,000
-The club still has to issue
-just one credential per member.
-
-23
-00:01:55,000 --> 00:02:00,000
-The launcher counts approvals. Flap
-handles liquidity and issuance.
-
-24
-00:02:00,000 --> 00:02:05,000
-These are separate rounds with
-terms fixed before funding.
-
-25
-00:02:05,000 --> 00:02:10,000
-All three share one question. Can
-the club release this edition?
-
-26
-00:02:10,000 --> 00:02:15,000
-Replay the final endorsement
-and inspect the fork evidence.
+00:02:06,180 --> 00:02:14,840
+Choose Try the last vote, then open
+Check Flap to run the proof tests.

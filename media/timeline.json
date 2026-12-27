@@ -1,189 +1,115 @@
 {
-  "title": "Count the Backers | Who can launch?",
+  "title": "Count the Backers",
+  "sponsor": "Flap",
   "duration": 135,
-  "actions": [
-    [
-      0.4,
-      "click",
-      "[data-run]"
-    ],
-    [
-      39,
-      "click",
-      "[data-evidence]"
-    ],
-    [
-      83,
-      "click",
-      "[data-close]"
-    ],
-    [
-      94,
-      "click",
-      "[data-fault]"
-    ],
-    [
-      103,
-      "click",
-      "[data-restart]"
-    ],
-    [
-      104,
-      "click",
-      "[data-run]"
-    ]
+  "fps": 30,
+  "url": "https://count-the-backers-kyuminkim.vercel.app/",
+  "chapters": [
+    {
+      "start": 0,
+      "end": 9,
+      "heading": "One vote left",
+      "evidence": "Synthetic club",
+      "caption": "Can a member cast the deciding vote by switching wallets? Watch the last spot."
+    },
+    {
+      "start": 9,
+      "end": 18,
+      "heading": "A new member counts",
+      "evidence": "Testnet fork replay",
+      "caption": "A new member brings us to fifteen. Now Flap checks the funding requirement."
+    },
+    {
+      "start": 18,
+      "end": 27,
+      "heading": "Fifteen can still fail",
+      "evidence": "Testnet fork replay",
+      "caption": "In a separate round, a smaller pool share doubles the funding requirement."
+    },
+    {
+      "start": 27,
+      "end": 36,
+      "heading": "Only one pool opens",
+      "evidence": "Testnet fork replay",
+      "caption": "Each round raised 2,000 units. Only A had enough votes and enough funding."
+    },
+    {
+      "start": 36,
+      "end": 45,
+      "heading": "Where the money went",
+      "evidence": "Testnet fork replay",
+      "caption": "B lacked one vote. C fell short on funding. All 40 refunds were claimed."
+    },
+    {
+      "start": 45,
+      "end": 54,
+      "heading": "A missing price",
+      "evidence": "Fault injection",
+      "caption": "Without a price, the club cannot check the minimum. The launch has to wait."
+    },
+    {
+      "start": 54,
+      "end": 63,
+      "heading": "Restore the quote",
+      "evidence": "Saved quote",
+      "caption": "Restore the price and the club can compare its funds with Flap’s minimum."
+    },
+    {
+      "start": 63,
+      "end": 72,
+      "heading": "Fresh membership proofs",
+      "evidence": "Local proofs",
+      "caption": "Your browser makes sixteen proofs from synthetic cards. One card appears twice."
+    },
+    {
+      "start": 72,
+      "end": 81,
+      "heading": "Same money, different rules",
+      "evidence": "Flap Portal read",
+      "caption": "Flap quotes a minimum of 1,500 for half the supply and 3,000 for a quarter."
+    },
+    {
+      "start": 81,
+      "end": 90,
+      "heading": "A launch rehearsal",
+      "evidence": "Recorded testnet fork",
+      "caption": "We ran the three launches on a local testnet fork with synthetic balances."
+    },
+    {
+      "start": 90,
+      "end": 99,
+      "heading": "Count cards privately",
+      "evidence": "Local proof checks",
+      "caption": "Semaphore checks membership. The club must still issue one card per person."
+    },
+    {
+      "start": 99,
+      "end": 108,
+      "heading": "What Flap does",
+      "evidence": "Recorded testnet fork",
+      "caption": "Flap creates the token and its pool. The launcher reserves tokens for depositors."
+    },
+    {
+      "start": 108,
+      "end": 117,
+      "heading": "Try a second wallet",
+      "evidence": "Synthetic club",
+      "caption": "The same card comes back through a second wallet. The count stays at fourteen."
+    },
+    {
+      "start": 117,
+      "end": 126,
+      "heading": "Two separate hurdles",
+      "evidence": "Synthetic club",
+      "caption": "A new card clears the vote. Watch what happens when the pool share shrinks."
+    },
+    {
+      "start": 126,
+      "end": 135,
+      "heading": "Cast the last vote",
+      "evidence": "Interactive demo",
+      "caption": "Choose Try the last vote, then open Check Flap to run the proof tests."
+    }
   ],
-  "captions": [
-    [
-      0,
-      5,
-      "Twenty wallets fund each round. Which one can launch?"
-    ],
-    [
-      5,
-      10,
-      "A gets a new endorsement. B repeats a credential."
-    ],
-    [
-      10,
-      16,
-      "On our testnet fork, A launches and B returns every deposit."
-    ],
-    [
-      16,
-      22,
-      "C has fifteen approvals too. Why does Flap hold it back?"
-    ],
-    [
-      22,
-      28,
-      "In this illustration, every round raises two thousand units."
-    ],
-    [
-      28,
-      33,
-      "A puts half the supply in the pool and clears the floor."
-    ],
-    [
-      33,
-      39,
-      "C commits one quarter. Its floor doubles to three thousand."
-    ],
-    [
-      39.12,
-      43.35,
-      "This browser creates sixteen fresh membership proofs."
-    ],
-    [
-      43.62,
-      47.85,
-      "A second wallet repeats one member. Still fourteen votes."
-    ],
-    [
-      48.12,
-      52.35,
-      "A new member brings us to fifteen."
-    ],
-    [
-      52.62,
-      56.85,
-      "Flap checks both floors. Only A can launch."
-    ],
-    [
-      57,
-      62,
-      "We tested all three launchers on a pinned BNB testnet fork."
-    ],
-    [
-      62,
-      67,
-      "These members and balances are synthetic. No public sale took place."
-    ],
-    [
-      67,
-      72,
-      "Flap checks the liquidity floor and creates the token and pool."
-    ],
-    [
-      72,
-      78,
-      "Liquidity tokens go to the dead address in that same transaction."
-    ],
-    [
-      78,
-      83,
-      "The launcher receives the other half for its twenty depositors."
-    ],
-    [
-      83,
-      88,
-      "Each depositor claims one twentieth of the reserve in A."
-    ],
-    [
-      88,
-      94,
-      "Every depositor in B gets their principal back exactly once."
-    ],
-    [
-      94,
-      99,
-      "If the price is missing, this rehearsal holds the launch."
-    ],
-    [
-      99,
-      104,
-      "Once time runs out, a stalled round can open refunds."
-    ],
-    [
-      104,
-      109,
-      "Wallets, amounts and timing stay visible to an observer."
-    ],
-    [
-      109,
-      115,
-      "The club still has to issue just one credential per member."
-    ],
-    [
-      115,
-      120,
-      "The launcher counts approvals. Flap handles liquidity and issuance."
-    ],
-    [
-      120,
-      125,
-      "These are separate rounds with terms fixed before funding."
-    ],
-    [
-      125,
-      130,
-      "All three share one question. Can the club release this edition?"
-    ],
-    [
-      130,
-      135,
-      "Replay the final endorsement and inspect the fork evidence."
-    ]
-  ],
-  "thumb": 48,
-  "checks": [
-    2,
-    36,
-    42,
-    48,
-    54,
-    61,
-    134
-  ],
-  "viewport": [
-    1440,
-    720
-  ],
-  "replayHz": 2,
-  "website": "count-the-backers-kyuminkim.vercel.app",
-  "verification": [
-    38.75,
-    57,
-    "16 fresh proofs"
-  ]
+  "action": "Try the last vote"
 }

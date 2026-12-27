@@ -1,52 +1,111 @@
 {
-  "version": "159.0.8154.113",
-  "viewport": [
-    1440,
-    720
-  ],
-  "duration": 135,
-  "sourceFrames": 271,
-  "verification": {
-    "start": 38.75,
-    "end": 57,
-    "measuredClickMs": 2982,
-    "text": "Live Portal read · BSC 97 · Block 150698128\n\nValid members\n14\nSame member, new wallet\n14\nRepeat blocked\nNew member\n15\nVote counted\n\n16 fresh proofs · 2.5 s · New group …8597614\n\n50% pool\n15 approvals\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\n25% pool\n15 approvals\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\nSame votes, same deposits. Flap sets the floor.\n\nSynthetic members. Two Portal previews before launch. No sale. Separate replay · 48 proofs verified in this browser (15 / 14 / 15 votes).",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
-  },
-  "mode": "Local replay with a virtual clock. Keyframes held between captures. Intended for offline demonstrations only.",
-  "replayHz": 2,
+  "timingNotes": [],
+  "origin": "https://count-the-backers-kyuminkim.vercel.app",
+  "seconds": 135,
+  "width": 1440,
+  "height": 810,
+  "fps": 30,
+  "frameCount": 4050,
+  "start": "2026-12-27T12:02:53.787Z",
+  "ok": true,
+  "errors": [],
+  "sourceSHA256": "134f4e82af59e488d5059dbc3608580e9866144cc85e63118e405d42a5958eb7",
   "actions": [
     {
-      "at": 0.4,
-      "op": "click",
-      "completed": 0.4
+      "at": 4411,
+      "action": "[data-run]",
+      "x": 720,
+      "y": 631
     },
     {
-      "at": 39,
-      "op": "click",
-      "completed": 39
+      "at": 46018,
+      "action": ".more summary",
+      "x": 226,
+      "y": 767
     },
     {
-      "at": 83,
-      "op": "click",
-      "completed": 83
+      "at": 47956,
+      "action": "[data-fault]",
+      "x": 181,
+      "y": 727
     },
     {
-      "at": 94,
-      "op": "click",
-      "completed": 94
+      "at": 54857,
+      "action": ".more summary",
+      "x": 226,
+      "y": 767
     },
     {
-      "at": 103,
-      "op": "click",
-      "completed": 103
+      "at": 56057,
+      "action": "[data-fault]",
+      "x": 202,
+      "y": 727
     },
     {
-      "at": 104,
-      "op": "click",
-      "completed": 104
+      "at": 64067,
+      "action": "[data-verify-now]",
+      "x": 1245,
+      "y": 44
+    },
+    {
+      "at": 80904,
+      "action": "escape"
+    },
+    {
+      "at": 82567,
+      "action": "[data-evidence]",
+      "x": 1122,
+      "y": 44
+    },
+    {
+      "at": 91020,
+      "action": "txt:Semaphore · 48 verified proofs",
+      "x": 720,
+      "y": 424
+    },
+    {
+      "at": 98427,
+      "action": "txt:Semaphore · 48 verified proofs",
+      "x": 720,
+      "y": 372
+    },
+    {
+      "at": 100123,
+      "action": "txt:Flap Pool Launch · v1.3.0",
+      "x": 720,
+      "y": 478
+    },
+    {
+      "at": 102362,
+      "action": "scroll:1"
+    },
+    {
+      "at": 107204,
+      "action": "escape"
+    },
+    {
+      "at": 109152,
+      "action": "[data-choice=\"same\"]",
+      "x": 618,
+      "y": 609
+    },
+    {
+      "at": 117544,
+      "action": "[data-choice=\"new\"]",
+      "x": 724,
+      "y": 609
+    },
+    {
+      "at": 121823,
+      "action": "[data-pool]",
+      "x": 825,
+      "y": 609
+    },
+    {
+      "at": 127926,
+      "action": "[data-restart]",
+      "x": 829,
+      "y": 670
     }
-  ],
-  "scriptErrors": []
+  ]
 }

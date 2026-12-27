@@ -1,21 +1,29 @@
 # Count the Backers
 
+One member tries to vote from two wallets. A club needs 15 different member credentials and enough liquidity to open a Flap pool.
+
+[Try the app](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the English demo](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Read the captions](media/captions.en.srt) · [Check the files](deployments/walkthrough.json)
+
 ## Interactive edition
 
-Try casting the last vote as a returning member, then as a new one. Change the pool share to see whether the same funds qualify. Check Flap generates proofs with synthetic members and reads Portal previews without launching a sale.
+Try the last vote, compare cards, change the pool share and select Check Flap.
 
-[Open the updated app](https://count-the-backers-kyuminkim.vercel.app/). The English video shows the previous layout and the same trials. The redesign adds no new transactions.
+Check Flap generates 16 new proofs in the browser and reads two Portal previews. We observed floors of $1,500 and $3,000. A separate BSC testnet fork produced 20 claims and 40 refunds. Cards and funds are synthetic. Membership issuance still matters. No public sale took place.
 
+[Film and reproduction](media/README.md) · [Browser capture](media/capture.json) · [Media checks](media/qc.json) · [Submission links](submission/links.json)
 
-## Current browser check
+## Technical record
+
+The notes below preserve earlier experiments and their limitations. Some controls had different names in those builds. Use the interactive edition above for the current walkthrough.
+
+## Earlier browser test
 
 Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
 
-## Judge walkthrough · 26 December 2026
+## Trial notes · 26 December 2026
 
 **Prove & check Flap** generates 16 fresh Semaphore proofs in your browser. One member tries a second wallet and the count stays at 14. A new member makes 15. With the same deposits, only the 50% pool clears Flap’s creation floor. In a separate BSC testnet fork experiment, fresh browser proofs led to 20 claims and 40 refunds. Members and balances are synthetic. No public sale.
 
-[Open the interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the new pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
 [Interactive demo](https://count-the-backers-kyuminkim.vercel.app/) · [English pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Sponsor integration](https://github.com/openai-lover/count-the-backers/blob/873d04a28c0d6f9af6809d7858f26d28f2544cd3/contracts/Backers.sol) · [Release checks](deployments/release.json)
 
@@ -141,4 +149,4 @@ KYUMIN KIM, solo project assisted by OpenAI Codex on implementation, tests, inte
 
 [Browser measurements](evidence/browser/README.md) · [Video and captions](media/README.md) · [Review decisions](review/decisions.md) · [Submission evidence](submission/requirements.md)
 
-The signed-out checks in the release record cover a browser demonstration and playback. They cannot establish live settlement, sponsor approval or acceptance by the event. To reproduce the web release, check out the source commit recorded there, install with npm ci, run npm run build and copy media/pitch.mp4, media/captions.en.srt and media/thumbnail.png into dist. Serve dist over HTTPS with the repository's headers when provided. Keep the prior build for rollback.
+The historical release record describes an earlier build. For current file hashes use the [walkthrough manifest](deployments/walkthrough.json).

@@ -1,53 +1,63 @@
-# Count the Backers | Who can launch?
+# Count the Backers
 
-00:00:00  Twenty wallets fund each round. Which one can launch?
+**00:00 · One vote left**  
+Can a member cast the deciding vote by switching wallets? Watch the last spot.  
+_Synthetic club_
 
-00:00:05  A gets a new endorsement. B repeats a credential.
+**00:09 · A new member counts**  
+A new member brings us to fifteen. Now Flap checks the funding requirement.  
+_Testnet fork replay_
 
-00:00:10  On our testnet fork, A launches and B returns every deposit.
+**00:18 · Fifteen can still fail**  
+In a separate round, a smaller pool share doubles the funding requirement.  
+_Testnet fork replay_
 
-00:00:16  C has fifteen approvals too. Why does Flap hold it back?
+**00:27 · Only one pool opens**  
+Each round raised 2,000 units. Only A had enough votes and enough funding.  
+_Testnet fork replay_
 
-00:00:22  In this illustration, every round raises two thousand units.
+**00:36 · Where the money went**  
+B lacked one vote. C fell short on funding. All 40 refunds were claimed.  
+_Testnet fork replay_
 
-00:00:28  A puts half the supply in the pool and clears the floor.
+**00:45 · A missing price**  
+Without a price, the club cannot check the minimum. The launch has to wait.  
+_Fault injection_
 
-00:00:33  C commits one quarter. Its floor doubles to three thousand.
+**00:54 · Restore the quote**  
+Restore the price and the club can compare its funds with Flap’s minimum.  
+_Saved quote_
 
-00:00:39  This browser creates sixteen fresh membership proofs.
+**01:03 · Fresh membership proofs**  
+Your browser makes sixteen proofs from synthetic cards. One card appears twice.  
+_Local proofs_
 
-00:00:43  A second wallet repeats one member. Still fourteen votes.
+**01:12 · Same money, different rules**  
+Flap quotes a minimum of 1,500 for half the supply and 3,000 for a quarter.  
+_Flap Portal read_
 
-00:00:48  A new member brings us to fifteen.
+**01:21 · A launch rehearsal**  
+We ran the three launches on a local testnet fork with synthetic balances.  
+_Recorded testnet fork_
 
-00:00:52  Flap checks both floors. Only A can launch.
+**01:30 · Count cards privately**  
+Semaphore checks membership. The club must still issue one card per person.  
+_Local proof checks_
 
-00:00:57  We tested all three launchers on a pinned BNB testnet fork.
+**01:39 · What Flap does**  
+Flap creates the token and its pool. The launcher reserves tokens for depositors.  
+_Recorded testnet fork_
 
-00:01:02  These members and balances are synthetic. No public sale took place.
+**01:48 · Try a second wallet**  
+The same card comes back through a second wallet. The count stays at fourteen.  
+_Synthetic club_
 
-00:01:07  Flap checks the liquidity floor and creates the token and pool.
+**01:57 · Two separate hurdles**  
+A new card clears the vote. Watch what happens when the pool share shrinks.  
+_Synthetic club_
 
-00:01:12  Liquidity tokens go to the dead address in that same transaction.
+**02:06 · Cast the last vote**  
+Choose Try the last vote, then open Check Flap to run the proof tests.  
+_Interactive demo_
 
-00:01:18  The launcher receives the other half for its twenty depositors.
-
-00:01:23  Each depositor claims one twentieth of the reserve in A.
-
-00:01:28  Every depositor in B gets their principal back exactly once.
-
-00:01:34  If the price is missing, this rehearsal holds the launch.
-
-00:01:39  Once time runs out, a stalled round can open refunds.
-
-00:01:44  Wallets, amounts and timing stay visible to an observer.
-
-00:01:49  The club still has to issue just one credential per member.
-
-00:01:55  The launcher counts approvals. Flap handles liquidity and issuance.
-
-00:02:00  These are separate rounds with terms fixed before funding.
-
-00:02:05  All three share one question. Can the club release this edition?
-
-00:02:10  Replay the final endorsement and inspect the fork evidence.
+[Try the app](https://count-the-backers-kyuminkim.vercel.app/)

@@ -1,13 +1,13 @@
 {
-  "previousRevision": "de47903ce315962a91ae6b44448ebf116d898012",
-  "scope": "Illustrated replay with step controls. The English film, verification excerpt and timings document the preceding interface. No new settlement, wallet interaction or user trial is claimed.",
+  "previousRevision": "09658dd4c154844d4a0342bbf85cdb43627cab76",
+  "scope": "English walkthrough of the interactive public build. The UI and verification routines are unchanged. Filming does not imply a new settlement, wallet interaction or user study.",
   "tests": 13,
   "version": "2026-12-27",
   "sourceFiles": {
     "deployments/web.tar.gz": "9eb4d875fe8f829e56756e06ec7e5c243be3e0d53dab6ac013d5efbdbf69999a",
-    "media/pitch.mp4": "74090f56abdbfca25c7f2d08313698f52975f7f7cf96dec070837e0d738612d3",
-    "media/captions.en.srt": "b5540b9157e37bed56a9755aa614fe01739d49c34d237595792a730997fe4b19",
-    "media/thumbnail.png": "eb8d93968395f08d1525ae1fb5f47c1bcabea0842e5eda2f0e61900d4295e9e4"
+    "media/pitch.mp4": "5e2f97a380c2d84ab68c08d7d3195480d1d154ce1c7b7d84e49643cfdfee6247",
+    "media/captions.en.srt": "abcd92a8a7849a5c6eb5eeacdfd8017eefd5e65e5f065912d33e70df1ddd3bdd",
+    "media/thumbnail.png": "4b5a3f490d687dd19b7d2b54037c0f759ce404379849238a45ea10897fac0113"
   },
   "assets": {
     "archivo-license.txt": "c3c8402eec0e31dc9a76851235b1c02a0bb821488b2db8e35bcc2ab60ca8fc2b",
@@ -33,12 +33,10 @@
   },
   "duration": 135,
   "verification": {
-    "start": 38.75,
-    "end": 57,
-    "measuredClickMs": 2982,
-    "text": "Live Portal read · BSC 97 · Block 150698128\n\nValid members\n14\nSame member, new wallet\n14\nRepeat blocked\nNew member\n15\nVote counted\n\n16 fresh proofs · 2.5 s · New group …8597614\n\n50% pool\n15 approvals\n$1,500\ncreation floor\n≈ $2,000 raised\nFloor met\n25% pool\n15 approvals\n$3,000\ncreation floor\n≈ $2,000 raised\nBelow floor\n\nSame votes, same deposits. Flap sets the floor.\n\nSynthetic members. Two Portal previews before launch. No sale. Separate replay · 48 proofs verified in this browser (15 / 14 / 15 votes).",
-    "second": "",
-    "scope": "Separate real-clock check on the production build. Hold times in video are editorial."
+    "capture": "media/capture.json",
+    "quality": "media/qc.json",
+    "timeline": "media/timeline.json",
+    "scope": "Screen recordings combine example inputs with the checks identified in each chapter. Playback time is not network latency."
   },
   "interfaceChecks": {
     "environment": "Local production build in Chrome. Public read-only data where applicable.",
