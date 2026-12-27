@@ -1,5 +1,9 @@
-# Count the Backers | Who can launch?
+# Count the Backers
 
-Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
+One member tries to vote from two wallets. A club needs 15 different member credentials and enough liquidity to open a Flap pool.
 
-[Interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Browser result](../media/capture.json) · [Release manifest](../deployments/walkthrough.json)
+Try the last vote, compare cards, change the pool share and select Check Flap.
+
+Check Flap generates 16 new proofs in the browser and reads two Portal previews. We observed floors of $1,500 and $3,000. A separate BSC testnet fork produced 20 claims and 40 refunds. Cards and funds are synthetic. Membership issuance still matters. No public sale took place.
+
+[Try the app](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the walkthrough](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Review the evidence](../README.md) · [Inspect the recording](../media/capture.json)

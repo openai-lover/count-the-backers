@@ -1,3 +1,10 @@
-# Count the Backers · introduction
+# Count the Backers · X
 
-Twenty wallets fund each round. One repeated credential changes the result. Then a third round clears the vote but misses Flap’s liquidity floor. Replay the launch and refunds on a local testnet fork with synthetic funds. https://count-the-backers-kyuminkim.vercel.app/
+## [Introduction](https://x.com/AlphaGgang/status/2137176185033703590)
+
+Another wallet, same member. Still 14 votes. A new member makes 15.
+
+Count the Backers shows why even 15 votes can miss Flap’s funding minimum. Synthetic funds, testnet fork, no public sale.
+
+https://count-the-backers-kyuminkim.vercel.app/
+https://count-the-backers-kyuminkim.vercel.app/pitch.mp4

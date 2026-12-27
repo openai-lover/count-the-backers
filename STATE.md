@@ -1,16 +1,27 @@
 # SUBMITTED · Count the Backers
 
-## Judge walkthrough · 26 December 2026
+## Interactive walkthrough
+
+Try the last vote, compare cards, change the pool share and select Check Flap.
+
+Check Flap generates 16 new proofs in the browser and reads two Portal previews. We observed floors of $1,500 and $3,000. A separate BSC testnet fork produced 20 claims and 40 refunds. Cards and funds are synthetic. Membership issuance still matters. No public sale took place.
+
+[Project](https://www.hackquest.io/ko/projects/Count-the-Backers) · [Website](https://count-the-backers-kyuminkim.vercel.app/) · [English video](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [X introduction](https://x.com/AlphaGgang/status/2137176185033703590) · [Submission records](submission/links.json)
+
+## Earlier checks
+
+These records describe prior checks and controls. See the [current guide](submission/judge.en.md) for this edition.
+
+## Trial notes · 26 December 2026
 
 Prove & check Flap makes 16 fresh Semaphore proofs in your browser. The same member with a different wallet leaves the vote at 14. A new member brings it to 15. Live Portal previews put the creation floors at $1,500 and $3,000 for the same deposits. Members and funds are synthetic. A separate BSC testnet fork produced 20 claims and 40 refunds. No public sale.
 
-[Open the interactive check](https://count-the-backers-kyuminkim.vercel.app/) · [Watch the new pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [Verification capture](media/capture.json)
 
 ## Previous submission record
 
 2026-12-25 UTC · Flap · KYUMIN KIM
 
-[Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · [X post](https://x.com/AlphaGgang/status/2136670850485244117) · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
+[Website](https://count-the-backers-kyuminkim.vercel.app/) · [Pitch](https://count-the-backers-kyuminkim.vercel.app/pitch.mp4) · X introduction listed above · [Event](https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon)
 
 HackQuest confirmed [Count the Backers](https://www.hackquest.io/ko/projects/Count-the-Backers) in the Flap track of BNB Privacy Hackathon on 25 December 2026 at 16:04 UTC. The refreshed dashboard listed the entry. We reopened it and verified both track selections and all four URLs. Judging eligibility is unconfirmed.
 
