@@ -40,7 +40,7 @@ const checked=Boolean(available)&&votes[0]===15&&votes[1]===14&&votes[2]===15&&
 const replay='Local replay · BSC testnet fork · Synthetic cards'
 const initial='Illustration · Synthetic cards and deposits'
 const frames=[
- ['Can one member vote twice?','The club needs 15 votes and Flap checks if it raised enough to open the pool.','One vote left',initial],
+ ['Can one member vote twice?','The club needs 15 different voters and enough funds to meet Flap’s minimum.','One vote left',initial],
  ['One card, one vote.','The same card voted from two wallets. Only one vote counted, so all 20 wallets got refunds.','Repeat blocked',replay],
  ['The new card counts.','A new card made 15 votes. With half the tokens in the pool, Flap needed '+floor(chain.share50.createUsdWad)+' units.','Pool opened',replay],
  ['Same votes. Higher bar.','A separate pool offered only 25% of its tokens. Flap needed '+floor(chain.share25.createUsdWad)+' units. All 20 wallets got refunds.','Too little raised',replay],
